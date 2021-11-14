@@ -25,8 +25,8 @@ console.log(r.first); // prints 5
 Standard [Array.slice] supports negative `start` and `end`, to access elements relative to the end of the array.
 
 For an iterable, you would have to convert it into an array, in order to do the same, which is why `slice` wasn't
-added to this library. However, if we dispense with the negative inputs support, we can implement it for
-any positive numbers, as shown below.
+added to this library. But if we dispense with the negative inputs, we can implement it for any positive numbers,
+as shown below.
 
 ```ts
 ```
