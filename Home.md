@@ -17,7 +17,18 @@ const r = pipe(
     stop((_, index) => index > 0) // stop after the first element
 );
 
-console.log(r.first); // prints 5
+console.log([...r]); //=> [5]
+```
+
+Because we are iterating into the first element only, we can simplify our code to just this:
+
+```ts
+const r = pipe(
+    iterable,
+    filter(value => value === 5) // find value that matches 5
+);
+
+console.log(r.first); //=> 5
 ```
 
 #### Slice logic
