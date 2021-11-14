@@ -31,19 +31,42 @@ added to this library. But if we dispense with the negative inputs, we can imple
 as shown below.
 
 ```ts
-import {pipe, filter, stop} from 'iter-ops';
+export function slice<T>(start?: number, end?: number): Piper<T, T> {
+    return (iterator: Iterable<T>) => ({
+        [Symbol.iterator](): Iterator<T> {
+            let index = 0, t = iterator[Symbol.iterator]();
+            const s = start ?? 0;
+            const e = end ?? Number.POSITIVE_INFINITY;
+            return {
+                next(): IteratorResult<T> {
+                    let a;
+                    do {
+                        a = t.next();
+                        if (!a.done && index++ >= s && index <= e) {
+                            return a;
+                        }
+                    } while (!a.done);
+                    return {value: undefined, done: true};
+                }
+            };
+        }
+    });
+}
+```
+
+Using our custom operator below:
+
+```ts
+import {pipe} from 'iter-ops';
 
 const iterable = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 
 const r = pipe(
     iterable,
-    filter(a => a === 5), // find the element equal 5
-    stop((_, index) => index > 0) // stop iteration after first element
+    slice(3, 7)
 );
 
-console.log(r.first); // prints 5
-
-
+console.log([...r]); //=> 4, 5, 6, 7
 ```
 
 [Array.slice]:https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice
