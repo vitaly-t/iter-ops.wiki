@@ -20,7 +20,7 @@ const r = pipe(
 console.log([...r]); //=> [5]
 ```
 
-Because we are iterating into the first element only, we can simplify our code to just this:
+Because we are iterating into the first match only, we can simplify our code to just this:
 
 ```ts
 const r = pipe(
