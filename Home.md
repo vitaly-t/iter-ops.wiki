@@ -11,13 +11,15 @@ import {pipe, filter, stop} from 'iter-ops';
 
 const iterable = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 
+const start = 3, end = 7;
+
 const r = pipe(
     iterable,
-    filter(a => a === 5), // find the element equal 5
-    stop((_, index) => index > 0) // stop iteration after first element
+    filter((_, index) => index >= start),
+    stop((_, index) => index - start + end === 0)
 );
 
-console.log(r.first); // prints 5
+console.log([...r]); //=> 3, 4, 5, 6, 7
 ```
 
 #### Slice logic
@@ -29,6 +31,19 @@ added to this library. But if we dispense with the negative inputs, we can imple
 as shown below.
 
 ```ts
+import {pipe, filter, stop} from 'iter-ops';
+
+const iterable = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+
+const r = pipe(
+    iterable,
+    filter(a => a === 5), // find the element equal 5
+    stop((_, index) => index > 0) // stop iteration after first element
+);
+
+console.log(r.first); // prints 5
+
+
 ```
 
 [Array.slice]:https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice
