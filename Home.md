@@ -17,5 +17,5 @@ const r = pipe(
     stop((_, index) => index > 0) // stop iteration after first element
 );
 
-console.log(r.first); // print 5
+console.log(r.first); // prints 5
 ```
