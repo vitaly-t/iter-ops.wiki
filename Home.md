@@ -20,7 +20,7 @@ const r = pipe(
 console.log([...r]); //=> [5]
 ```
 
-Because we are iterating into the first match only, we can simplify our code to just this:
+Since we are iterating into the first match only, we can simplify our code to just this:
 
 ```ts
 const r = pipe(
@@ -30,6 +30,8 @@ const r = pipe(
 
 console.log(r.first); //=> 5
 ```
+
+Because we are explicitly requesting just the first element, the iteration will stop on the first match.
 
 #### Slice logic
 
