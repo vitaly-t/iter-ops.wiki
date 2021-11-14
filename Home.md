@@ -20,7 +20,7 @@ const r = pipe(
 console.log(r.first); // prints 5
 ```
 
-#### Use up to N first elements
+#### Stop after first N elements
 
 ```ts
 import {pipe, stop} from 'iter-ops';
