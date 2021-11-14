@@ -37,8 +37,8 @@ Because we are explicitly requesting just the first element, the iteration will 
 
 Standard [Array.slice] supports negative `start` and `end`, to access elements relative to the end of the array.
 
-For an iterable, you would have to convert it into an array, in order to do the same, which is why `slice` wasn't
-added to this library. But if we dispense with the negative inputs, we can implement it for any positive numbers,
+For an iterable, you would have to convert it into an array first, which is why `slice` wasn't
+added to the library. But if we dispense with the negative inputs, we can implement it for any positive numbers,
 as shown below.
 
 ```ts
