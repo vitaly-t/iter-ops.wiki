@@ -67,7 +67,7 @@ export function slice<T>(start?: number, end?: number): Piper<T, T> {
 }
 ```
 
-Using our custom operator below:
+Using our custom `slice` operator below:
 
 ```ts
 import {pipe} from 'iter-ops';
