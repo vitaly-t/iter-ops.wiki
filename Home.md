@@ -2,7 +2,7 @@
 
 The library supports sufficient set of operators, to implement any other composite logic.
 
-Find below some examples of such composite logic.
+Find below some examples of such composite logic, plus custom operators.
 
 #### Find the first matching element
 
