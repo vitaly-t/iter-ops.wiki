@@ -31,6 +31,8 @@ added to this library. But if we dispense with the negative inputs, we can imple
 as shown below.
 
 ```ts
+import {Piper} from 'iter-ops';
+
 export function slice<T>(start?: number, end?: number): Piper<T, T> {
     return (iterator: Iterable<T>) => ({
         [Symbol.iterator](): Iterator<T> {
