@@ -19,3 +19,16 @@ const r = pipe(
 
 console.log(r.first); // prints 5
 ```
+
+#### Slice logic
+
+Standard [Array.slice] supports negative `start` and `end`, to access elements relative to the end of the array.
+
+For an iterable, you would have to convert it into an array, in order to do the same, which is why `slice` wasn't
+added to this library. However, if we dispense with the negative inputs support, we can implement it for
+any positive numbers, as shown below.
+
+```ts
+```
+
+[Array.slice]:https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice
