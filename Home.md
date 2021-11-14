@@ -11,15 +11,13 @@ import {pipe, filter, stop} from 'iter-ops';
 
 const iterable = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 
-const start = 3, end = 7;
-
 const r = pipe(
     iterable,
-    filter((_, index) => index >= start),
-    stop((_, index) => index - start + end === 0)
+    filter(value => value === 5), // find value that matches 5
+    stop((_, index) => index > 0) // stop after the first element
 );
 
-console.log([...r]); //=> 3, 4, 5, 6, 7
+console.log(r.first); // prints 5
 ```
 
 #### Slice logic
