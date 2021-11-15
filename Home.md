@@ -33,6 +33,8 @@ console.log(r.first); //=> 5
 
 Because we are explicitly requesting just the first element, the iteration will stop on the first match.
 
+And if you replace `filter` with `start` operator above, it will work the same.
+
 #### Slice logic
 
 Standard [Array.slice] supports negative `start` and `end`, to access elements relative to the end of the array.
