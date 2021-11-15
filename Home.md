@@ -47,9 +47,9 @@ as shown below.
 import {Piper} from 'iter-ops';
 
 export function slice<T>(start?: number, end?: number): Piper<T, T> {
-    return (iterator: Iterable<T>) => ({
+    return (iterable: Iterable<T>) => ({
         [Symbol.iterator](): Iterator<T> {
-            const i = iterator[Symbol.iterator]();            
+            const i = iterable[Symbol.iterator]();            
             const s = start ?? 0;
             const e = end ?? Number.POSITIVE_INFINITY;
             let index = 0;
