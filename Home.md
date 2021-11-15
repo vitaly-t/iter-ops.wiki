@@ -82,4 +82,22 @@ const r = pipe(
 console.log([...r]); //=> 4, 5, 6, 7
 ```
 
+Note that you can get the same result with the `start` and `stop` operators:
+
+```ts
+import {pipe, start, stop} from 'iter-ops';
+
+const iterable = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+
+const s = 3, e = 7;
+
+const r = pipe(
+    iterable,
+    start((_, index) => index === s),
+    stop((_, index) => index === e - s)
+);
+
+console.log([...r]); //=> 4, 5, 6, 7
+```
+
 [Array.slice]:https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice
