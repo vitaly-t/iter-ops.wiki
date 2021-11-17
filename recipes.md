@@ -2,7 +2,7 @@
 
 This is only for things not explicitly covered by the [API].
 
-### Operations
+### Operations:
 
 * [find](#find)
 * [skipUntil](#skip-until)
