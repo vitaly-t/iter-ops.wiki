@@ -36,8 +36,8 @@ When you need to verify whether the iterable is empty:
 const i = pipe(iterable, operators...);
 ```
 
-You can use `i.first === undefined`, which is valid for as long as `undefined` cannot be a valid first value in your iterable,
-in which case you will just have to count the items explicitly:
+You can use `i.first === undefined`, which is valid for as long as `undefined` cannot be a valid first value in your iterable.
+Otherwise, you will have to count the values explicitly:
 
 ```ts
 const isEmpty = pipe(i, count()).first;
