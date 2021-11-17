@@ -56,7 +56,7 @@ Otherwise, you will have to count the values explicitly:
 const isEmpty = pipe(i, count()).first === 0;
 ```
 
-And if you want to add a default to an empty iterable, simply use [defaultEmpty] operator.
+And if you just want to add a default to an empty iterable, simply use [defaultEmpty] operator.
 
 ### skipUntil
 
