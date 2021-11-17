@@ -5,13 +5,13 @@
 
 Equivalent to `find(condition)` can have two forms;
 
-* filter with that condition, and take the first item:
+* when we want the final value immediately:
 
 ```ts
 pipe(filter(condition)).first //=> actual matched item
 ```
 
-* explicit 1-item limit inside the pipe:
+* when we want to continue the pipe sequence:
 
 ```ts
 pipe(filter(condition), take(1)) //=> one-value iterable with the matched item
