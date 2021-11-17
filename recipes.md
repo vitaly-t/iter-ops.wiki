@@ -30,7 +30,7 @@ pipe(iterable, filter(condition), take(1)) //=> one-value iterable with the matc
 
 ### isEmpty
 
-When you need to verify whether the iterable is empty:
+When you need to verify whether the resulting iterable is empty:
 
 ```ts
 const i = pipe(iterable, operators...);
