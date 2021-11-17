@@ -52,6 +52,8 @@ Otherwise, you will have to count the values explicitly:
 const isEmpty = pipe(i, count()).first === 0;
 ```
 
+And if you want to add a default to an empty iterable, just use [defaultEmpty] operator.
+
 ### skipUntil
 
 Skipping until `condition` becomes `true` is the same as to `start` when `condition` becomes `true`:
@@ -94,3 +96,4 @@ Taking while `condition` is `true` is the same as to `stop` when `condition` bec
 `takeWhile(condition)` => `stop(!condition)`
 
 [API]:https://github.com/vitaly-t/iter-ops#api
+[defaultEmpty]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/default-empty.ts
