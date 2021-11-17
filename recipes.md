@@ -19,20 +19,24 @@ pipe(filter(condition), take(1)) //=> one-value iterable with the matched item
 
 ### skipUntil
 
-Skip until `condition` returns `true` is the same as to `start` when `condition` returns `true`:
+Skipping until `condition` becomes `true` is the same as to `start` when `condition` becomes `true`:
 
 `skipUntil(condition)` => `start(condition)`
 
 ### skipWhile
 
-Skip while `condition` returns `true` is the same as to `start` when `condition` returns `false`:
+Skipping while `condition` is `true` is the same as to `start` when `condition` becomes `false`:
 
 `skipWhile(condition)` => `start(!condition)`
 
 ### takeUntil
 
+Taking until `condition` becomes `true` is the same as to `stop` when `condition` becomes `true`:
+
 `takeUntil(condition)` => `stop(condition)`
 
 ### takeWhile
+
+Taking while `condition` is `true` is the same as to `stop` when `condition` becomes `false`:
 
 `takeWhile(condition)` => `stop(!condition)`
