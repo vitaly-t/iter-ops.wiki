@@ -103,4 +103,11 @@ const r = pipe(
 console.log([...r]); //=> 4, 5, 6, 7
 ```
 
+#### Mixed operators
+
+* `skipUntil(condition)` => `start(condition)`
+* `skipWhile(condition)` => `start(!condition)`
+* `takeUntil(condition)` => `stop(condition)`
+* `takeWhile(condition)` => `stop(!condition)`
+
 [Array.slice]:https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice
