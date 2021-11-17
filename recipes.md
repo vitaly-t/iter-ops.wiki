@@ -24,7 +24,7 @@ Skip until `condition` returns `true` is the same as to `start` when `condition`
 
 #### skipWhile
 
-Skip while `conidition` returns `true` is the same as to `start` when `condition` returns `false`:
+Skip while `condition` returns `true` is the same as to `start` when `condition` returns `false`:
 
 `skipWhile(condition)` => `start(!condition)`
 
