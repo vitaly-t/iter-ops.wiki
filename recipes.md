@@ -5,12 +5,12 @@
 ### Operations:
 
 * [find](#find)
-* [isEmpty](#is-empty)
-* [skipUntil](#skip-until)
-* [skipWhile](#skip-while)
+* [isEmpty](#isempty)
+* [skipUntil](#skipuntil)
+* [skipWhile](#skipwhile)
 * [slice](#slice)
-* [takeUntil](#take-until)
-* [takeWhile](#take-while)
+* [takeUntil](#takeuntil)
+* [takeWhile](#takewhile)
 
 ### find
 
