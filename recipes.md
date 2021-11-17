@@ -2,16 +2,18 @@
 
 #### find
 
-Either filter with that condition, and take the first item at the end:
+Equivalent to `find(condition)` can have two forms;
+
+* filter with that condition, and take the first item:
 
 ```ts
-pipe(filter(condition)).first
+pipe(filter(condition)).first //=> actual matched item
 ```
 
-Or use explicit 1-item limit inside the operator sequence:
+* explicit 1-item limit inside the pipe:
 
 ```ts
-pipe(filter(condition), take(1))
+pipe(filter(condition), take(1)) //=> one-value iterable with the matched item
 ```
 
 #### skipUntil
