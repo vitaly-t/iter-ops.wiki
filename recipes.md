@@ -40,7 +40,7 @@ You can use `i.first === undefined` check, which is valid for as long as `undefi
 Otherwise, you will have to count the values explicitly:
 
 ```ts
-const isEmpty = pipe(i, count()).first;
+const isEmpty = pipe(i, count()).first === 0;
 ```
 
 ### skipUntil
