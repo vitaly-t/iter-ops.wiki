@@ -31,7 +31,7 @@ pipe(iterable, filter(condition), take(1)) //=> one-value iterable with the matc
 
 ### find (last)
 
-Equivalent to find the last matching value:
+Equivalent to finding the last matching value:
 
 ```ts
 pipe(iterable, filter(condition), last())
