@@ -1,2 +1,2 @@
-Equivalents for frequent operations and well-known operators.
+### Equivalents for frequent operations and well-known operators.
 
