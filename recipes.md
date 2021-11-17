@@ -19,7 +19,7 @@ Equivalent to `find(condition)` can have two forms...
 * when we want just the final value:
 
 ```ts
-pipe(iterable, filter(condition)).first //=> first matched item
+pipe(iterable, filter(condition)).first //=> first matched item | undefined
 ```
 
 * when we want to continue the pipe sequence:
