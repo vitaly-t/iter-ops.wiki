@@ -5,6 +5,7 @@
 ### Operations:
 
 * [find](#find)
+* [isEmpty](#is-empty)
 * [skipUntil](#skip-until)
 * [skipWhile](#skip-while)
 * [slice](#slice)
@@ -25,6 +26,21 @@ pipe(iterable, filter(condition)).first //=> first matched item
 
 ```ts
 pipe(iterable, filter(condition), take(1)) //=> one-value iterable with the matched item
+```
+
+### isEmpty
+
+When you need to verify whether the iterable is empty:
+
+```ts
+const i = pipe(iterable, operators...);
+```
+
+You can use `i.first === undefined`, which is valid for as long as `undefined` cannot be a valid first value in your iterable,
+in which case you will just have to count the items explicitly:
+
+```ts
+const isEmpty = pipe(i, count()).first;
 ```
 
 ### skipUntil
