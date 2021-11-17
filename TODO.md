@@ -1,4 +1,4 @@
-### List of items that I'm considering adding presently.
+### List of items that I'm considering adding.
 
 * Extend operator `last` to accept an optional callback, to emit the last value
   that satisfies the predicate
