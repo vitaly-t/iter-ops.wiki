@@ -35,6 +35,8 @@ Equivalent to finding the last matching value:
 
 ```ts
 pipe(iterable, filter(condition), last())
+// or just:
+pipe(iterable, last(condition))
 ```
 
 ### isEmpty
