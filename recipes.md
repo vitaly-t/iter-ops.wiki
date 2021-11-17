@@ -5,7 +5,7 @@
 
 Equivalent to `find(condition)` can have two forms;
 
-* when we want the final value immediately:
+* when we want just the final value:
 
 ```ts
 pipe(filter(condition)).first //=> first matched item
