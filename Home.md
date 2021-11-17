@@ -103,7 +103,9 @@ const r = pipe(
 console.log([...r]); //=> 4, 5, 6, 7
 ```
 
-#### Mixed operators
+#### Other operators
+
+Here are some well-known operators, and their equivalents in this library.
 
 * `skipUntil(condition)` => `start(condition)`
 * `skipWhile(condition)` => `start(!condition)`
