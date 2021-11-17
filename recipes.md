@@ -4,8 +4,8 @@
 
 ### Operations:
 
-* [find - first](#find---first)
-* [find - last](#find---last)
+* [find (first)](#find---first)
+* [find (last)](#find---last)
 * [isEmpty](#isempty)
 * [skipUntil](#skipuntil)
 * [skipWhile](#skipwhile)
@@ -13,7 +13,7 @@
 * [takeUntil](#takeuntil)
 * [takeWhile](#takewhile)
 
-### find - first
+### find (first)
 
 Equivalent to `find(condition)` can have two forms...
 
@@ -29,7 +29,7 @@ pipe(iterable, filter(condition)).first //=> first matched item | undefined
 pipe(iterable, filter(condition), take(1)) //=> one-value iterable with the matched item
 ```
 
-### find - last
+### find (last)
 
 Equivalent to find the last matching value:
 
