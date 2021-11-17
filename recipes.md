@@ -41,7 +41,7 @@ Skipping while `condition` is `true` is the same as to `start` when `condition` 
 
 ### slice
 
-For arrays, `slice(start, end)` can take negative indexes, relative to the end of the array.
+For arrays, [slice(start, end)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice) can take negative indexes, relative to the end of the array.
 This is not possible with iterators, which can only go from start till end.
 
 However, for any combination of positive indexes, we can replicate the behavior:
