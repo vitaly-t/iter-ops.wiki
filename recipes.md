@@ -2,6 +2,8 @@
 
 This is only for things not explicitly covered by the [API].
 
+### Operations
+
 * [find](#find)
 * [skipUntil](#skip-until)
 * [skipWhile](#skip-while)
