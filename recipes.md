@@ -1,5 +1,7 @@
 ### Equivalents for frequent operations and well-known operators.
 
+NOTE: This is only for things not explicitly covered by the [API].
+
 * [find](#find)
 * [skipUntil](#skip-until)
 * [skipWhile](#skip-while)
@@ -63,3 +65,5 @@ Taking until `condition` becomes `true` is the same as to `stop` when `condition
 Taking while `condition` is `true` is the same as to `stop` when `condition` becomes `false`:
 
 `takeWhile(condition)` => `stop(!condition)`
+
+[API]:https://github.com/vitaly-t/iter-ops#api
