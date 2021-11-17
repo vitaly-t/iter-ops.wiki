@@ -2,7 +2,16 @@
 
 #### skipUntil
 
-* `skipUntil(condition)` => `start(condition)`
-* `skipWhile(condition)` => `start(!condition)`
-* `takeUntil(condition)` => `stop(condition)`
-* `takeWhile(condition)` => `stop(!condition)`
+`skipUntil(condition)` => `start(condition)`
+
+#### skipWhile
+
+`skipWhile(condition)` => `start(!condition)`
+
+#### takeUntil
+
+`takeUntil(condition)` => `stop(condition)`
+
+#### takeWhile
+
+`takeWhile(condition)` => `stop(!condition)`
