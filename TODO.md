@@ -4,3 +4,4 @@
   that satisfies the predicate
 * Add operator `takeLast(count)`
 * `catchError<T>(cb(err: any, index: number, lastValue?: T)): Iterable<T>` - report any error, with the current index + the last successful value, which is `undefined` when `index = 0`.
+* Add `catch` method to `IteratorExt` type.
