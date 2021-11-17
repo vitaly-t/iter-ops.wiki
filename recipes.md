@@ -4,7 +4,8 @@
 
 ### Operations:
 
-* [find](#find)
+* [find - first](#find---first)
+* [find - last](#find---last)
 * [isEmpty](#isempty)
 * [skipUntil](#skipuntil)
 * [skipWhile](#skipwhile)
