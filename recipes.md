@@ -12,7 +12,7 @@
 * [takeUntil](#takeuntil)
 * [takeWhile](#takewhile)
 
-### find
+### find - first
 
 Equivalent to `find(condition)` can have two forms...
 
@@ -26,6 +26,14 @@ pipe(iterable, filter(condition)).first //=> first matched item | undefined
 
 ```ts
 pipe(iterable, filter(condition), take(1)) //=> one-value iterable with the matched item
+```
+
+### find - last
+
+Equivalent to find the last matching value:
+
+```ts
+pipe(iterable, filter(condition), last())
 ```
 
 ### isEmpty
