@@ -1,6 +1,6 @@
 ### Equivalents for frequent operations and well-known operators.
 
-### find:(#find)
+* [find](#find)
 
 ### find
 
