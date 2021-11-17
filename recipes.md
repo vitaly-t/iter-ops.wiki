@@ -18,6 +18,8 @@ pipe(filter(condition), take(1)) //=> one-value iterable with the matched item
 
 #### skipUntil
 
+Skip until `condition` returns `true` is the same as to `start` when `condition` returns `true`:
+
 `skipUntil(condition)` => `start(condition)`
 
 #### skipWhile
