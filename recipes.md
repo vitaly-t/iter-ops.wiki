@@ -1,6 +1,7 @@
 ### Equivalents for frequent operations and well-known operators.
 
-#### find
+
+### find
 
 Equivalent to `find(condition)` can have two forms;
 
@@ -16,22 +17,22 @@ pipe(filter(condition)).first //=> actual matched item
 pipe(filter(condition), take(1)) //=> one-value iterable with the matched item
 ```
 
-#### skipUntil
+### skipUntil
 
 Skip until `condition` returns `true` is the same as to `start` when `condition` returns `true`:
 
 `skipUntil(condition)` => `start(condition)`
 
-#### skipWhile
+### skipWhile
 
 Skip while `condition` returns `true` is the same as to `start` when `condition` returns `false`:
 
 `skipWhile(condition)` => `start(!condition)`
 
-#### takeUntil
+### takeUntil
 
 `takeUntil(condition)` => `stop(condition)`
 
-#### takeWhile
+### takeWhile
 
 `takeWhile(condition)` => `stop(!condition)`
