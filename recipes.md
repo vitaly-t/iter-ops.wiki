@@ -67,8 +67,8 @@ const s = 3, e = 7; // start + end indexes
 
 pipe(
     iterable,
-    start((_, i) => i === s),
-    stop((_, i) => i === e - s)
+    start((_, index) => index === s),
+    stop((_, index) => index === e - s)
 );
 ```
 
