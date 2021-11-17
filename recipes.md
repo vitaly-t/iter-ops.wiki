@@ -3,6 +3,7 @@
 * [find](#find)
 * [skipUntil](#skip-until)
 * [skipWhile](#skip-while)
+* [slice](#slice)
 * [takeUntil](#take-until)
 * [takeWhile](#take-while)
 
@@ -36,8 +37,8 @@ Skipping while `condition` is `true` is the same as to `start` when `condition` 
 
 ### slice
 
-For arrays, `slice(start, stop)` can take negative indexes, relative to the end of the array.
-This is not possible with iterators, which can only go from start to finish.
+For arrays, `slice(start, end)` can take negative indexes, relative to the end of the array.
+This is not possible with iterators, which can only go from start till end.
 
 However, for any combination of positive indexes, we can replicate the behavior:
 
