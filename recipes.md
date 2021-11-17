@@ -1,6 +1,10 @@
 ### Equivalents for frequent operations and well-known operators.
 
 * [find](#find)
+* [skipUntil](#skip-until)
+* [skipWhile](#skip-while)
+* [takeUntil](#take-until)
+* [takeWhile](#take-while)
 
 ### find
 
