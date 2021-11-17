@@ -8,7 +8,7 @@ Equivalent to `find(condition)` can have two forms;
 * when we want the final value immediately:
 
 ```ts
-pipe(filter(condition)).first //=> actual matched item
+pipe(filter(condition)).first //=> first matched item
 ```
 
 * when we want to continue the pipe sequence:
