@@ -1,4 +1,4 @@
-### Equivalents for frequent operations and well-known operators.
+## Equivalents for frequent operations and well-known operators.
 
 This is only for things not explicitly covered by the [API].
 
