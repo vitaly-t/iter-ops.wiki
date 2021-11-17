@@ -13,13 +13,13 @@ Equivalent to `find(condition)` can have two forms;
 * when we want just the final value:
 
 ```ts
-pipe(filter(condition)).first //=> first matched item
+pipe(iterable, filter(condition)).first //=> first matched item
 ```
 
 * when we want to continue the pipe sequence:
 
 ```ts
-pipe(filter(condition), take(1)) //=> one-value iterable with the matched item
+pipe(iterable, filter(condition), take(1)) //=> one-value iterable with the matched item
 ```
 
 ### skipUntil
@@ -33,6 +33,23 @@ Skipping until `condition` becomes `true` is the same as to `start` when `condit
 Skipping while `condition` is `true` is the same as to `start` when `condition` becomes `false`:
 
 `skipWhile(condition)` => `start(!condition)`
+
+### slice
+
+For arrays, `slice(start, stop)` can take negative indexes, relative to the end of the array.
+This is not possible with iterators, which can only go from start to finish.
+
+However, for any combination of positive indexes, we can replicate the behavior:
+
+```ts
+const s = 3, e = 7; // start + end indexes
+
+pipe(
+    iterable,
+    start((_, i) => i === s),
+    stop((_, i) => i === e - s)
+);
+```
 
 ### takeUntil
 
