@@ -59,7 +59,8 @@ pipe(iterable, ...operators)
     .catch() // second handler
     .catch() // third handler
 
-// will produce: pipe(iterable, ...operators, catchError, catchError, catchError);
+// this will produce:
+// pipe(iterable, ...operators, catchError, catchError, catchError);
 ```
 
 [catchError]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/catch-error.ts
