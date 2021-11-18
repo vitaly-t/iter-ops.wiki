@@ -35,8 +35,6 @@ pipe(iterable, ...operators)
 ```
 
 This will simply append [catchError] to the end of the pipeline, so the result is the same as with the
-explicit error handling, just different syntax.
-
-However, the adds the flexibility of handling errors separately from the pipeline implementation.
+explicit error handling. However, the adds the flexibility of handling errors separately from the pipeline implementation.
 
 [catchError]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/catch-error.ts
