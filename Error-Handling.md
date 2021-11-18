@@ -55,9 +55,9 @@ For implicit error handling, this means you can chain as many handlers as you wa
 
 ```ts
 pipe(iterable, ...operators)
-    .catch(() => {}) // first handler
-    .catch(() => {}) // second handler
-    .catch(() => {}) // third handler
+    .catch() // first handler
+    .catch() // second handler
+    .catch() // third handler
 
 // will produce: pipe(iterable, ...operators, catchError, catchError, catchError);
 ```
