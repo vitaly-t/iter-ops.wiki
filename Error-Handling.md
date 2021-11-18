@@ -11,7 +11,7 @@ pipe(iterable, operators..., catchError((error, index, lastValue) => {
 Parameters passed into the error handler:
 
 * `error` - the error that was thrown
-* `index` - index of the value that we failed to get
+* `index` - index of the value that we failed to retrieve
 * `lastValue` - last value that we got successfully from the iterable, if there was any (`undefined` otherwise)
 
 At the end, the callback is expected to do one of the following:
