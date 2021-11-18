@@ -1,7 +1,5 @@
 **Some temporary to-do notes for myself**
 
-* Add `catch` method to `IteratorExt` type, which upon the call would add `catchError` handler to the end of the sequence.
-
 * Consider adding a custom operator example later on...
 
 ```ts
