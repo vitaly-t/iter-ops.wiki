@@ -1,4 +1,4 @@
-This library has a very simple structure and architecture.
+This library features a very simple structure and architecture.
 
 Each operator here is simply a function that takes some parameters, and returns another function that takes the source iterable, applies the transformation to it, and returns a new iterable. This means that technically, you can execute any operator independently, outside the pipeline:
 
