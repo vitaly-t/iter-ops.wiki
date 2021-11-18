@@ -50,4 +50,16 @@ pipe(iterable, operator1, catchError, operator2, operator3, catchError);
 //=> second catchError will handle errors thrown by operator2 and operator3
 ```
 
+For implicit error handling, this means you can chain as many handlers as you want, each will be appending another
+[catchError] to the end of the iterable:
+
+```ts
+pipe(iterable, ...operators)
+    .catch(() => {}) // first handler
+    .catch(() => {}) // second handler
+    .catch(() => {}) // third handler
+
+// will produce: pipe(iterable, ...operators, catchError, catchError, catchError);
+```
+
 [catchError]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/catch-error.ts
