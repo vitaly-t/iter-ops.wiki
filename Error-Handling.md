@@ -10,7 +10,7 @@ This library supports explicit + implicit ways of handling iteration errors, as 
 
 ### Explicit error handling
 
-You can handle all upstream errors with a [catchError] operator at the end of the pipeline:
+You can handle all upstream iteration errors with a [catchError] operator at the end of the pipeline:
 
 ```ts
 pipe(iterable, ...operators, catchError((error, index, lastValue) => {
