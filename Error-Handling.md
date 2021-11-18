@@ -47,7 +47,7 @@ explicit error handling. However, this adds the flexibility of handling errors s
 
 ### Chaining error handlers
 
-You can chain as many error handlers as you want, each handling what's upstream after the last error handler.
+You can chain as many error handlers as you want, each handling what's upstream, after the last error handler.
 
 For explicit error handling, this means you can have any number of [catchError] operators inside the pipeline:
 
