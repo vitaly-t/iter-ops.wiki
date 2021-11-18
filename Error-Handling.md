@@ -5,7 +5,7 @@ This library supports explicit + implicit ways of adding error handlers.
 You can handle upstream errors with [catchError] operator at the end of the pipeline:
 
 ```ts
-pipe(iterable, operators..., catchError((error, index, lastValue) => {
+pipe(iterable, ...operators, catchError((error, index, lastValue) => {
     // handling the error (logging it, etc)
 
     // re-throw (or throw new) error, or return an alternative value
@@ -26,6 +26,17 @@ At the end, the callback is expected to do one of the following:
 
 ### Implicit error handling
 
+You can use `catch` on the piped iterable:
 
+```ts
+pipe(iterable, ...operators)
+    .catch((error, index, lastValue) => {
+    });
+```
+
+This will simply append [catchError] to the end of the pipeline, so the result is the same as with the
+explicit error handling, just different syntax.
+
+This however allows adding error handling separately from the pipeline implementation.
 
 [catchError]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/catch-error.ts
