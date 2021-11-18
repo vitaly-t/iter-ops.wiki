@@ -1,4 +1,10 @@
-This library supports explicit + implicit ways of handling errors during iteration.
+Due to the synchronous nature of iterables here, you can always resort to the regular `try/catch` at the point where iteration
+is triggered in your code. However, this presents some problems:
+
+* Reusable iterables can trigger different errors, depending on usage, which means manual error handling will be required everywhere
+* Verbose error-handling coding around every use of iterables is a fairly poor and time-consuming practice
+
+That's why here we are covering error handling strictly during iteration, for which this library supports explicit + implicit ways of handling errors.
 
 ### Explicit error handling
 
