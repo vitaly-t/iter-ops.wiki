@@ -40,7 +40,7 @@ pipe(iterable, filter(condition), last())
 pipe(iterable, last(condition))
 ```
 
-And if you want `N` last matching items:
+And if you want `N` last matching values:
 
 ```ts
 pipe(iterable, filter(condition), takeLast(N))
