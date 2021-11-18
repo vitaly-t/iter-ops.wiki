@@ -1,4 +1,4 @@
-### List of items that I'm considering adding.
+**Some temporary to-do notes for myself**
 
 * Add operator `takeLast(count)`
 * Add operator `catchError<T>(cb(err: any, index: number, lastValue?: T)): Iterable<T>` - report any error, with the current index + the last successful value, which is `undefined` when `index = 0`.
