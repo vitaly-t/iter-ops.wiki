@@ -1,9 +1,11 @@
 **Available Resources:**
 
 * [API] - list of all supported operators
+* [Architecture] - some notes on the architecture
 * [Error Handling] - how to handle errors
 * [Recipes] - extra code examples
 
 [API]:https://github.com/vitaly-t/iter-ops#api
+[Architecture]:https://github.com/vitaly-t/iter-ops/wiki/Architecture
 [Recipes]:https://github.com/vitaly-t/iter-ops/wiki/Recipes
 [Error Handling]:https://github.com/vitaly-t/iter-ops/wiki/Error-Handling
