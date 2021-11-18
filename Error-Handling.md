@@ -42,7 +42,7 @@ explicit error handling. However, the adds the flexibility of handling errors se
 You can chain as many error handlers as you want, each handling what's upstream after the last error handler.
 
 For explicit error handling, this means you can have any number of [catchError] operators within the pipeline,
-and not necessarily at the end, but anywhere:
+and not just at the end:
 
 ```ts
 pipe(iterable, operator1, catchError, operator2, operator3, catchError);
