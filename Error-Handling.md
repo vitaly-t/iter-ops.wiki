@@ -55,6 +55,7 @@ For explicit error handling, this means you can have any number of [catchError] 
 pipe(iterable, operator1, catchError, operator2, operator3, catchError);
 //=> first catchError will handle errors thrown by operator1
 //=> second catchError will handle errors thrown by operator2 and operator3
+//=> second catchError will handle all errors, if the first catchError re-throws
 ```
 
 For implicit error handling, this means you can chain any number of `catch` handlers at the end of the pipeline,
