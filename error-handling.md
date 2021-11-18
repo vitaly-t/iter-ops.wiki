@@ -1,1 +1,0 @@
-About error handling
