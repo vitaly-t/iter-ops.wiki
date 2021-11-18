@@ -2,8 +2,6 @@
 
 **NOTE:** This is only for things not explicitly covered by the [API].
 
-### Operations:
-
 * [find (first)](#find-first)
 * [find (last)](#find-last)
 * [skipUntil](#skipuntil)
