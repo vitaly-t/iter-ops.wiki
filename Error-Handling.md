@@ -39,4 +39,15 @@ explicit error handling. However, the adds the flexibility of handling errors se
 
 ### Error chaining
 
+You can chain as many error handlers as you want, each handling what's upstream after the last error handler.
+
+For explicit error handling, this means you can have any number of [catchError] operators within the pipeline,
+and not necessarily at the end, but anywhere:
+
+```ts
+pipe(iterable, operator1, catchError, operator2, operator3, catchError);
+//=> first catchError will handle errors thrown by operator1
+//=> second catchError will handle errors thrown by operator2 and operator3
+```
+
 [catchError]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/catch-error.ts
