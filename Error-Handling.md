@@ -1,4 +1,4 @@
-This library supports explicit + implicit ways of adding error handlers.
+This library supports explicit + implicit ways of handling errors during iteration.
 
 ### Explicit error handling
 
