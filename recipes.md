@@ -40,6 +40,12 @@ pipe(iterable, filter(condition), last())
 pipe(iterable, last(condition))
 ```
 
+And if you want `N` last matching items:
+
+```ts
+pipe(iterable, filter(condition), takeLast(N))
+```
+
 ### skipUntil
 
 Skipping until `condition` becomes `true` is the same as to `start` when `condition` becomes `true`:
