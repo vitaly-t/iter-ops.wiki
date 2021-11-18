@@ -26,7 +26,7 @@ At the end, the callback is expected to do one of the following:
 
 ### Implicit error handling
 
-You can use `catch` on the piped iterable:
+You can use `catch` on any piped iterable:
 
 ```ts
 pipe(iterable, ...operators)
