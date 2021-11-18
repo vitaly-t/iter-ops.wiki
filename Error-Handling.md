@@ -1,6 +1,6 @@
 This library supports explicit + implicit ways of adding error handlers.
 
-### Explicit error handlers
+### Explicit error handling
 
 You can handle upstream errors with [catchError] operator at the end of the pipeline:
 
@@ -24,7 +24,7 @@ At the end, the callback is expected to do one of the following:
 * Throw a new error
 * Return a new alternative value of the compatible type (as emitted by the preceding operator)
 
-### Implicit error handlers
+### Implicit error handling
 
 
 
