@@ -6,7 +6,6 @@
 
 * [find (first)](#find-first)
 * [find (last)](#find-last)
-* [isEmpty](#isempty)
 * [skipUntil](#skipuntil)
 * [skipWhile](#skipwhile)
 * [slice](#slice)
@@ -40,23 +39,6 @@ pipe(iterable, filter(condition), last())
 
 pipe(iterable, last(condition))
 ```
-
-### isEmpty
-
-When you need to verify whether the resulting iterable is empty:
-
-```ts
-const i = pipe(iterable, operators...);
-```
-
-You can use `i.first === undefined` check, which is valid for as long as `undefined` cannot be a valid first value.
-Otherwise, you will have to count the values explicitly:
-
-```ts
-const isEmpty = pipe(i, count()).first === 0;
-```
-
-And if you just want to add a default to an empty iterable, simply use [defaultEmpty] operator.
 
 ### skipUntil
 
@@ -100,4 +82,3 @@ Taking while `condition` is `true` is the same as to `stop` when `condition` bec
 `takeWhile(condition)` => `stop(!condition)`
 
 [API]:https://github.com/vitaly-t/iter-ops#api
-[defaultEmpty]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/default-empty.ts
