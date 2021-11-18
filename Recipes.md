@@ -48,15 +48,15 @@ pipe(iterable, filter(condition), takeLast(N))
 
 ### skipUntil
 
-Skipping until `condition` becomes `true` is the same as to `start` when `condition` becomes `true`:
+Skipping until `predicate` returns `true` is the same as to `start` when `predicate` predicate `true`:
 
-`skipUntil(condition)` => `start(condition)`
+`skipUntil(predicate)` => `start(predicate)`
 
 ### skipWhile
 
-Skipping while `condition` is `true` is the same as to `start` when `condition` becomes `false`:
+Skipping while `predicate` is returning `true` is the same as to `start` when `predicate` returns `false`:
 
-`skipWhile(condition)` => `start(!condition)`
+`skipWhile(predicate)` => `start(!predicate)`
 
 ### slice
 
@@ -77,14 +77,14 @@ pipe(
 
 ### takeUntil
 
-Taking until `condition` becomes `true` is the same as to `stop` when `condition` becomes `true`:
+Taking until `predicate` returns `true` is the same as to `stop` when `predicate` returns `true`:
 
-`takeUntil(condition)` => `stop(condition)`
+`takeUntil(predicate)` => `stop(predicate)`
 
 ### takeWhile
 
-Taking while `condition` is `true` is the same as to `stop` when `condition` becomes `false`:
+Taking while `predicate` is returning `true` is the same as to `stop` when `predicate` returns `false`:
 
-`takeWhile(condition)` => `stop(!condition)`
+`takeWhile(predicate)` => `stop(!predicate)`
 
 [API]:https://github.com/vitaly-t/iter-ops#api
