@@ -48,7 +48,7 @@ pipe(iterable, filter(condition), takeLast(N))
 
 ### skipUntil
 
-Skipping until `predicate` returns `true` is the same as to `start` when `predicate` predicate `true`:
+Skipping until `predicate` returns `true` is the same as to `start` when `predicate` predicate returns `true`:
 
 `skipUntil(predicate)` => `start(predicate)`
 
