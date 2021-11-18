@@ -73,6 +73,14 @@ pipe(
     start((_, index) => index === s),
     stop((_, index) => index === e - s)
 );
+
+// or in a shorter form:
+
+pipe(
+    iterable,
+    skip(s),
+    take(e - s)
+);
 ```
 
 ### takeUntil
