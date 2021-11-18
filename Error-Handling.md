@@ -50,8 +50,8 @@ pipe(iterable, operator1, catchError, operator2, operator3, catchError);
 //=> second catchError will handle errors thrown by operator2 and operator3
 ```
 
-For implicit error handling, this means you can chain as many handlers as you want, each will be appending another
-[catchError] to the end of the iterable:
+For implicit error handling, this means you can chain any number of `catch` handlers at the end of the pipeline,
+each will be appending another [catchError] to the end of the iterable:
 
 ```ts
 pipe(iterable, ...operators)
