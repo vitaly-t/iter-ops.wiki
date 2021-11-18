@@ -1,5 +1,5 @@
 Due to the synchronous nature of iterables here, you can always resort to the regular `try/catch` at the point where iteration
-is triggered in your code. However, this presents some problems:
+is triggered in your code. This however presents some problems:
 
 * Reusable iterables can trigger different errors, depending on usage, which means manual error handling will be required
   at every point of triggering an iteration.
