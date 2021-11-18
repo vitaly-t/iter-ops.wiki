@@ -37,7 +37,7 @@ pipe(iterable, ...operators)
 This will simply append [catchError] to the end of the pipeline, so the result is the same as with the
 explicit error handling. However, the adds the flexibility of handling errors separately from the pipeline implementation.
 
-### Error chaining
+### Chaining error handlers
 
 You can chain as many error handlers as you want, each handling what's upstream after the last error handler.
 
