@@ -1,8 +1,8 @@
 **Equivalents for frequent operations and well-known operators.**
 
----
-
 **NOTE:** This is only for things not explicitly covered by the [API].
+
+---
 
 * [find (first)](#find-first)
 * [find (last)](#find-last)
