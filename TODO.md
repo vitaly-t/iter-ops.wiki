@@ -5,7 +5,7 @@
 * Add `catch` method to `IteratorExt` type, which upon the call would add `catchError` handler to the end of the sequence.
 
 
-* Consider a custom operator example later on...
+* Consider adding a custom operator example later on...
 
 ```ts
 export function slice<T>(start?: number, end?: number): Piper<T, T> {
