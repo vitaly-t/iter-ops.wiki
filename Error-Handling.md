@@ -1,3 +1,7 @@
+This library supports explicit + implicit ways of adding error handlers.
+
+### Explicit error handlers
+
 You can handle upstream errors with [catchError] operator at the end of the pipeline:
 
 ```ts
@@ -19,5 +23,9 @@ At the end, the callback is expected to do one of the following:
 * Re-throw the `error` that was passed in
 * Throw a new error
 * Return a new alternative value of the compatible type (as emitted by the preceding operator)
+
+### Implicit error handlers
+
+
 
 [catchError]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/catch-error.ts
