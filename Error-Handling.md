@@ -20,7 +20,7 @@ pipe(iterable, ...operators, catchError((error, ctx) => {
     //
     //  - re-throw the original error;
     //  - throw a new error;
-    //  - do nothing (the value becomes simply skipped);
+    //  - do nothing (the value is simply skipped);
     //  - provide an alternative value, via ctx.emit(value)
 }))
 ```
