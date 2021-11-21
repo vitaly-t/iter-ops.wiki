@@ -16,7 +16,7 @@ You can handle all upstream iteration errors with a [catchError] operator at the
 pipe(iterable, ...operators, catchError((error, ctx) => {
     // Handling the error (logging it, etc)
 
-    // After that, you can any of the following:
+    // After that, you can do any of the following:
     //
     //  - re-throw the original error;
     //  - throw a new error;
