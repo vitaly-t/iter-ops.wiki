@@ -30,6 +30,8 @@ Parameters passed into the error handler:
 * `error` - the original error that was thrown;
 * `ctx` - iteration error context - see [IErrorContext](https://github.com/vitaly-t/iter-ops/blob/main/src/types.ts#L4) type.
 
+The handler can provide an alternative iteration value, by calling `ctx.emit(value)`.
+
 ### Implicit error handling
 
 You can use `catch` on any piped iterable:
