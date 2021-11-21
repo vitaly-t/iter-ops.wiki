@@ -13,10 +13,14 @@ This library supports explicit + implicit ways of handling iteration errors, as 
 You can handle all upstream iteration errors with a [catchError] operator at the end of the pipeline:
 
 ```ts
-pipe(iterable, ...operators, catchError((error, index, lastValue) => {
-    // handling the error (logging it, etc)
+pipe(iterable, ...operators, catchError((error, ctx) => {
+    // Handling the error (logging it, etc)
 
-    // re-throw (or throw new) error, or return an alternative value
+    // After that, you can any of the following:
+    //  - re-throw the original error;
+    //  - throw a new error;
+    //  - do nothing (the value becomes simply skipped);
+    //  - provide an alternative value, by calling ctx.emit(value)
 }))
 ```
 
