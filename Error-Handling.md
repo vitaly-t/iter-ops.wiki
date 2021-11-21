@@ -27,7 +27,7 @@ pipe(iterable, ...operators, catchError((error, ctx) => {
 
 Parameters passed into the error handler:
 
-* `error` - the original error that was thrown
+* `error` - the original error that was thrown;
 * `ctx` - iteration error context - see [IErrorContext](https://github.com/vitaly-t/iter-ops/blob/main/src/types.ts#L4) type.
 
 ### Implicit error handling
@@ -36,7 +36,7 @@ You can use `catch` on any piped iterable:
 
 ```ts
 pipe(iterable, ...operators)
-    .catch((error, index, lastValue) => {
+    .catch((error, ctx) => {
     });
 ```
 
