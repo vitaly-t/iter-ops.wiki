@@ -17,6 +17,7 @@ pipe(iterable, ...operators, catchError((error, ctx) => {
     // Handling the error (logging it, etc)
 
     // After that, you can any of the following:
+    //
     //  - re-throw the original error;
     //  - throw a new error;
     //  - do nothing (the value becomes simply skipped);
@@ -26,15 +27,8 @@ pipe(iterable, ...operators, catchError((error, ctx) => {
 
 Parameters passed into the error handler:
 
-* `error` - the error that was thrown
-* `index` - index of the value that we failed to retrieve
-* `lastValue` - last value that we got successfully from the iterable, if there was any (`undefined` otherwise)
-
-At the end, the callback is expected to do one of the following:
-
-* Re-throw the `error` that was passed in
-* Throw a new error
-* Return a new alternative value of the compatible type (as emitted by the preceding operator)
+* `error` - the original error that was thrown
+* `ctx` - iteration error context - see [IErrorContext](https://github.com/vitaly-t/iter-ops/blob/main/src/types.ts#L4) type.
 
 ### Implicit error handling
 
