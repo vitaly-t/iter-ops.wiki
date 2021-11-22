@@ -18,7 +18,7 @@ pipe(iterable, ...operators, catchError((error, ctx) => {
 
     // After that, you can do any of the following:
     //
-    //  - nothing (just skip the value);
+    //  - nothing (just let it skip the value);
     //  - provide a new/alternative value (via ctx.emit(value));
     //  - re-throw the original error;
     //  - throw a new error.
