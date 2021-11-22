@@ -48,13 +48,13 @@ pipe(iterable, filter(condition), takeLast(N))
 
 ### skipUntil
 
-Skipping until `predicate` returns `true` is the same as to `start` when `predicate` returns `true`:
+Skipping until `predicate` returns `true` is the same as to `start` once `predicate` returns `true`:
 
 `skipUntil(predicate)` => `start(predicate)`
 
 ### skipWhile
 
-Skipping while `predicate` is returning `true` is the same as to `start` when `predicate` returns `false`:
+Skipping while `predicate` is returning `true` is the same as to `start` once `predicate` returns `false`:
 
 `skipWhile(predicate)` => `start(!predicate)`
 
@@ -85,13 +85,13 @@ pipe(
 
 ### takeUntil
 
-Taking until `predicate` returns `true` is the same as to `stop` when `predicate` returns `true`:
+Taking until `predicate` returns `true` is the same as to `stop` once `predicate` returns `true`:
 
 `takeUntil(predicate)` => `stop(predicate)`
 
 ### takeWhile
 
-Taking while `predicate` is returning `true` is the same as to `stop` when `predicate` returns `false`:
+Taking while `predicate` is returning `true` is the same as to `stop` once `predicate` returns `false`:
 
 `takeWhile(predicate)` => `stop(!predicate)`
 
