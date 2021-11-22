@@ -5,7 +5,7 @@ is triggered in your code. This however presents some problems:
   at every point of triggering an iteration.
 * Verbose error-handling coding around every use of iterables is a fairly poor and time-consuming practice.
 
-That's why here we are covering error handling strictly during iteration, as values are retrieved one by one.
+That's why here we are covering error handling strictly during/inside iteration, as values are retrieved one by one.
 This library supports explicit + implicit ways of handling iteration errors, as documented below.
 
 ### Explicit error handling
