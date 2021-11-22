@@ -18,7 +18,7 @@ This however doesn't mean that you should ever be using it this way, because fun
 A more reasonable way of taking advantage of the open architecture is to construct pipelines dynamically:
 
 ```ts
-function buildPipeline(iterable, unique?: boolean): Iterable<number> {
+function buildPipeline(iterable, unique?: boolean) {
     let i = pipe(
           iterable,
           filter(f => f > 100),
