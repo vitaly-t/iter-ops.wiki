@@ -20,7 +20,7 @@ A more reasonable way of taking advantage of the open architecture is to constru
 ```ts
 function buildPipeline(data: Iterable<number>, unique?: boolean) {
     let i = pipe(
-          iterable,
+          data,
           filter(f => f > 100),
           defaultEmpty([1, 2, 3]) // default, if output is empty
     );
