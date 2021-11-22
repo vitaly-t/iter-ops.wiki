@@ -1,6 +1,6 @@
-This library features a very simple structure and architecture.
+This library features a simple and open architecture.
 
-Each operator here is simply a function that takes some parameters, and returns another function that takes the source iterable, applies the transformation to it, and returns a new iterable. This means that technically, you can execute any operator independently, outside the pipeline:
+Each operator here is just a function that takes some parameters, and returns another function that takes the source iterable, applies the transformation to it, and returns a new iterable. This means that technically, you can execute any operator independently, outside the pipeline:
 
 ```ts
 const i1 = concat(3, 4)([1, 2]);
