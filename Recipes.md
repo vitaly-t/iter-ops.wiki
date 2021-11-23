@@ -50,13 +50,13 @@ pipe(iterable, filter(condition), takeLast(N))
 
 Skipping until `predicate` returns `true` is the same as to `start` once `predicate` returns `true`:
 
-`skipUntil(predicate)` => `start(predicate)`
+`skipUntil(predicate)` => `start(predicate)`, i.e. the `predicate` logic is the same
 
 ### skipWhile
 
 Skipping while `predicate` is returning `true` is the same as to `start` once `predicate` returns `true`:
 
-`skipWhile(predicate)` => `start(!predicate)`
+`skipWhile(predicate)` => `start(!predicate)`, i.e. reversed `predicate` logic
 
 ### slice
 
@@ -87,12 +87,12 @@ pipe(
 
 Taking until `predicate` returns `true` is the same as to `stop` once `predicate` returns `true`:
 
-`takeUntil(predicate)` => `stop(predicate)`
+`takeUntil(predicate)` => `stop(predicate)`, i.e. the `predicate` logic is the same
 
 ### takeWhile
 
 Taking while `predicate` is returning `true` is the same as to `stop` once `predicate` returns `true`:
 
-`takeWhile(predicate)` => `stop(!predicate)`
+`takeWhile(predicate)` => `stop(!predicate)`, i.e. reversed `predicate` logic
 
 [API]:https://github.com/vitaly-t/iter-ops#api
