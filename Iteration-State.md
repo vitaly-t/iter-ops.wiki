@@ -4,7 +4,7 @@ All operators support `state` (of type [IterationState]) as the last callback pa
 
 It is to help with special/complex processing logic, when the callback needs to keep intermediate processing data.
 
-**example:**
+**Example:**
 
 ```ts
 const i = pipe(
