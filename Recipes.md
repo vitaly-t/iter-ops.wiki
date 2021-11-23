@@ -54,7 +54,7 @@ Skipping until `predicate` returns `true` is the same as to `start` once `predic
 
 ### skipWhile
 
-Skipping while `predicate` is returning `true` is the same as to `start` once `predicate` returns `false`:
+Skipping while `predicate` is returning `true` is the same as to `start` once `predicate` returns `true`:
 
 `skipWhile(predicate)` => `start(!predicate)`
 
@@ -91,7 +91,7 @@ Taking until `predicate` returns `true` is the same as to `stop` once `predicate
 
 ### takeWhile
 
-Taking while `predicate` is returning `true` is the same as to `stop` once `predicate` returns `false`:
+Taking while `predicate` is returning `true` is the same as to `stop` once `predicate` returns `true`:
 
 `takeWhile(predicate)` => `stop(!predicate)`
 
