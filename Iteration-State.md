@@ -1,6 +1,6 @@
 **Added in v0.5.0**
 
-All operators support `state` (of type [IterationState]) as the last callback parameter (except for `distinct` and `last`).
+All operators that take a callback, support `state` (of type [IterationState]), as the last callback parameter, except for `distinct` and `last`, because those do not need it.
 
 It is to help with special/complex processing logic, when the callback needs to keep intermediate processing data.
 
