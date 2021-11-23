@@ -11,6 +11,8 @@ const i = pipe(
     iterable,
     filter((value, index, state) => {
         // state = {} / empty object, to keep any state-related values
+
+        // you can change the processing logic, based on the state
     })
 );
 ```
