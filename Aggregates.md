@@ -28,7 +28,7 @@ const i = pipe(
        // process list of values, and return the result
        return [1, 2, 3]; // return an iterable
     }),
-    spread() // emit preceeding values-iterables into the pipeline
+    spread() // emit values-iterables into the pipeline
 );
 
 const result = [...i]; //=> [1, 2, 3]
