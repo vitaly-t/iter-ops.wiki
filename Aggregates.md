@@ -4,13 +4,13 @@ Operator [aggregate] accumulates all values, then calls such aggregate function,
 
 ```ts
 const i = pipe(
-              iterable,
-              operator1,
-              operator2,
-              ...,
-              aggregate(values => {
-                  // process list of values, and return the result
-             })
+    iterable,
+    operator1,
+    operator2,
+    ...,
+    aggregate(values => {
+       // process list of values, and return the result
+    })
 );
 
 const result = [...i];
