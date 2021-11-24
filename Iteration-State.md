@@ -1,6 +1,6 @@
 Most operators that take a callback function, support `state` (of type [IterationState]), as the last callback parameter.
 
-It is there to help with special/complex processing logic, when the callback needs to keep intermediate processing data.
+It is there to help with special processing logic, when the callback needs to keep intermediate processing data.
 
 **Example:**
 
