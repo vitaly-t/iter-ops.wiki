@@ -3,15 +3,20 @@ Aggregate - any function that takes accumulated values, to process and return th
 Operator [aggregate] accumulates all values, then calls such aggregate function, and emits its result as a single value:
 
 ```ts
-pipe(
-    iterable,
-    operator1,
-    operator2,
-    ...,
-    aggregate(values => {
-        // process list of values, and return the result
-    })
+const i = pipe(
+              iterable,
+              operator1,
+              operator2,
+              ...,
+              aggregate(values => {
+                  // process list of values, and return the result
+             })
 );
+
+const result = [...i];
+
+// a single value with the result will be emitted,
+// which means you can use "i.first" instead.
 ```
 
 ```
