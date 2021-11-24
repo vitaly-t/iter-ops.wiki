@@ -79,8 +79,8 @@ import {pipe, aggregate, distinct} from 'iter-ops';
 
 const i = pipe(
     input,
-    distinct(a => a.value),
-    aggregate(values => groupBy(values, a => a.group))
+    distinct(a => a.value), // get objects with unique "value"
+    aggregate(values => groupBy(values, a => a.group)) // grouping by "group" value
 );
 
 console.log(i.first);
