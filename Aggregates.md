@@ -42,8 +42,8 @@ There can be an unlimited number of aggregate functions, from generic to specifi
 
 What they all have in common is:
 
-* They all operate on a complete dataset, which makes them completely out of scope, as far as iterables go.
-* Implementing them as a custom operator wouldn't make any sense, for the same reason as above.
+* They all operate on a complete dataset, which makes them out of scope, as far as iterables go.
+* Implementing them as a custom operator wouldn't make sense, for the same reason as above.
 
 That's why we have [aggregate] operator, so you can add any external aggregate function to the iterable pipeline with ease.
 
