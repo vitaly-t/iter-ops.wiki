@@ -34,9 +34,5 @@ const i = pipe(
 const result = [...i]; //=> [1, 2, 3]
 ```
 
-```
-This page is currently being worked on, so please check back later ;)
-```
-
 [spread]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/spread.ts
 [aggregate]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/aggregate.ts
