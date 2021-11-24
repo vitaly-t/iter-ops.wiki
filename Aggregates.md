@@ -38,6 +38,14 @@ const result = [...i]; //=> [1, 2, 3]
 
 ## concept
 
+There can be an unlimited number of aggregate functions, from generic to specific ones.
+
+What they all have in common, is 2 things:
+
+* They all operate on a complete dataset, which makes them completely out of scope, as far as iterables go.
+* Implementing them as a custom operator wouldn't make any sense, for the same reason as above.
+
+This is why we have [aggregate] operator, so you can add any such external aggregate function to the iterable pipeline with ease.
 
 [spread]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/spread.ts
 [aggregate]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/aggregate.ts
