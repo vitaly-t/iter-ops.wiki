@@ -75,6 +75,8 @@ function groupBy<T>(array: T[], predicate: (v: T) => string) {
 Let's select objects with unique `value`, and then group those by `group` value:
 
 ```ts
+import {pipe, aggregate, distinct} from 'iter-ops';
+
 const i = pipe(
     input,
     distinct(a => a.value),
@@ -82,6 +84,15 @@ const i = pipe(
 );
 
 console.log(i.first);
+```
+
+**output:**
+
+```
+{
+  first: [ { group: 'first', value: 111 }, { group: 'first', value: 333 } ],
+  second: [ { group: 'second', value: 222 }, { group: 'second', value: 444 } ]
+}
 ```
 
 [spread]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/spread.ts
