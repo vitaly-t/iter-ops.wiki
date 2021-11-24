@@ -19,8 +19,11 @@ const result = [...i];
 // which means you can use i.first in place of [...i]
 ```
 
+And when your aggregate function returns an iterable, and you want its values emitted into the pipeline, use [spread] operator after the [aggregate].
+
 ```
 This page is currently being worked on, so please check back later ;)
 ```
 
+[spread]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/spread.ts
 [aggregate]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/aggregate.ts
