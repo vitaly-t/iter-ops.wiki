@@ -47,12 +47,12 @@ What they all have in common is:
 
 That's why we have [aggregate] operator, so you can add any external aggregate function to the iterable pipeline with ease.
 
-**EXAMPLE**
+## Example
 
 For the example below, we have:
 
-* `input` - list of objects to be processed
-* `groupBy` - some external, aggregate-like function
+* `input` - list of objects to be processed;
+* `groupBy` - some external, aggregate-like function.
 
 ```ts
 const input = [
