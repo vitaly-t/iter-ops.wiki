@@ -47,5 +47,31 @@ What they all have in common is:
 
 That's why we have [aggregate] operator, so you can add any external aggregate function to the iterable pipeline with ease.
 
+**EXAMPLE**
+
+What we have initially is: `input` - the list of objects that needs to be processed, plus `groupBy` - some external, aggregate-like function:
+
+```ts
+const input = [
+    {group: 'first', value: 111},
+    {group: 'second', value: 222},
+    {group: 'second', value: 222},
+    {group: 'first', value: 333},
+    {group: 'first', value: 333},
+    {group: 'second', value: 444}
+];
+
+// external function that groups objects by property value:
+function groupBy<T>(array: T[], predicate: (v: T) => string) {
+    return array.reduce((acc, value) => {
+        (acc[predicate(value)] ||= []).push(value);
+        return acc;
+    }, {} as { [key: string]: T[] });
+}
+
+Let's select objects with unique `value`, and then group those by `group` value:
+
+```
+
 [spread]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/spread.ts
 [aggregate]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/aggregate.ts
