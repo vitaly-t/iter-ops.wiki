@@ -16,7 +16,7 @@ const i = pipe(
 const result = [...i];
 
 // a single value with the result will be emitted,
-// which means you can use "i.first" instead.
+// which means you can use i.first in place of [...i]
 ```
 
 ```
