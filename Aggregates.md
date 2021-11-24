@@ -49,7 +49,7 @@ That's why we have [aggregate] operator, so you can add any external aggregate f
 
 **EXAMPLE**
 
-What we have initially is: `input` - the list of objects that needs to be processed, plus `groupBy` - some external, aggregate-like function:
+Below we have: `input` - list of objects to be processed, plus `groupBy` - some external, aggregate-like function:
 
 ```ts
 const input = [
@@ -61,7 +61,7 @@ const input = [
     {group: 'second', value: 444}
 ];
 
-// external function that groups objects by property value:
+// groups objects by property value:
 function groupBy<T>(array: T[], predicate: (v: T) => string) {
     return array.reduce((acc, value) => {
         (acc[predicate(value)] ||= []).push(value);
