@@ -2,7 +2,7 @@ _**Def.** Aggregate - any function that takes accumulated values, to process and
 
 ## Usage
 
-Operator [aggregate] accumulates all values, then calls an aggregate function, and emits its result as a single value:
+Operator [aggregate] accumulates all values, then calls the aggregate function, and emits its result as a single value:
 
 ```ts
 const i = pipe(
