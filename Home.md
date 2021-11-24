@@ -5,9 +5,11 @@
 * [Error Handling] - how to handle errors
 * [Iteration State] - iteration state feature
 * [Recipes] - extra code examples
+* [Aggregates] - documentation for aggregates
 
 [API]:https://github.com/vitaly-t/iter-ops#api
 [Architecture]:https://github.com/vitaly-t/iter-ops/wiki/Architecture
 [Recipes]:https://github.com/vitaly-t/iter-ops/wiki/Recipes
 [Error Handling]:https://github.com/vitaly-t/iter-ops/wiki/Error-Handling
 [Iteration State]:https://github.com/vitaly-t/iter-ops/wiki/Iteration-State
+[Aggregates]:https://github.com/vitaly-t/iter-ops/wiki/Aggregates
