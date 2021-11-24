@@ -27,7 +27,8 @@ const i = pipe(
     iterable,
     ...,
     aggregate(values => {
-       // process list of values, and return the result
+       // process list of values
+
        return [1, 2, 3]; // return an iterable
     }),
     spread() // emit values-iterables into the pipeline
