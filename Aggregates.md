@@ -18,7 +18,7 @@ const result = [...i]; //=> [123]
 // which means you can use i.first in place of [...i]
 ```
 
-And when your aggregate function returns an iterable, and you want its values emitted into the pipeline, use [spread] operator after the [aggregate].
+And when your aggregate function returns an iterable, and you want its values emitted into the pipeline, use [spread] operator after the [aggregate]:
 
 ```ts
 const i = pipe(
