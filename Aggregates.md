@@ -68,9 +68,17 @@ function groupBy<T>(array: T[], predicate: (v: T) => string) {
         return acc;
     }, {} as { [key: string]: T[] });
 }
-
+```
 Let's select objects with unique `value`, and then group those by `group` value:
 
+```ts
+const i = pipe(
+    input,
+    distinct(a => a.value),
+    aggregate(values => groupBy(values, a => a.group))
+);
+
+console.log(i.first);
 ```
 
 [spread]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/spread.ts
