@@ -9,7 +9,7 @@ const i = pipe(
     iterable,
     ...,
     aggregate(values => {
-       // process list of values, and return the result
+       // process list of values, and return the result;
        return 123;
     })
 );
