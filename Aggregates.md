@@ -31,7 +31,7 @@ const i = pipe(
 
        return [1, 2, 3]; // return an iterable
     }),
-    spread() // emits downstream values from iterables
+    spread() // emits values from iterables
 );
 
 const result = [...i]; //=> [1, 2, 3]
