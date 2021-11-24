@@ -1,6 +1,6 @@
 Aggregate - any function that takes accumulated values, to process and return the result.
 
-## usage
+## Usage
 
 Operator [aggregate] accumulates all values, then calls such aggregate function, and emits its result as a single value:
 
@@ -36,7 +36,7 @@ const i = pipe(
 const result = [...i]; //=> [1, 2, 3]
 ```
 
-## concept
+## Concept
 
 There can be an unlimited number of aggregate functions, from generic to specific ones.
 
