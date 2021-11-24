@@ -1,5 +1,7 @@
 Aggregate - any function that takes accumulated values, to process and return the result.
 
+## usage
+
 Operator [aggregate] accumulates all values, then calls such aggregate function, and emits its result as a single value:
 
 ```ts
@@ -33,6 +35,9 @@ const i = pipe(
 
 const result = [...i]; //=> [1, 2, 3]
 ```
+
+## concept
+
 
 [spread]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/spread.ts
 [aggregate]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/aggregate.ts
