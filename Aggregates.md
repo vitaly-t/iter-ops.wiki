@@ -49,7 +49,10 @@ That's why we have [aggregate] operator, so you can add any external aggregate f
 
 **EXAMPLE**
 
-Below we have: `input` - list of objects to be processed, plus `groupBy` - some external, aggregate-like function:
+For the example below, we have:
+
+* `input` - list of objects to be processed
+* `groupBy` - some external, aggregate-like function
 
 ```ts
 const input = [
