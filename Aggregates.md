@@ -27,7 +27,7 @@ const i = pipe(
     iterable,
     ...,
     aggregate(values => {
-       // process list of values
+       // process list of values;
 
        return [1, 2, 3]; // return an iterable
     }),
