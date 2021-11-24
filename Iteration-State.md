@@ -10,7 +10,7 @@ It is there to help with special/complex processing logic, when the callback nee
 const i = pipe(
     iterable,
     filter((value, index, state) => {
-        // state = {} / empty object, persisted through the iteration session for the operator,
+        // state = {} / empty object, persisted through the iteration session of the operator,
         // so you can change the processing logic, based on the state.
     })
 );
