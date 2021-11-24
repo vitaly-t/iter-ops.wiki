@@ -38,7 +38,7 @@ const result = [...i]; //=> [1, 2, 3]
 
 ## Concept
 
-There can be an unlimited number of aggregate functions, from generic to specific ones.
+There can be any number of aggregate functions, from generic to specific ones.
 
 What they all have in common is:
 
