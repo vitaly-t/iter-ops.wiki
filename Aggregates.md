@@ -20,7 +20,7 @@ const result = [...i]; //=> [123]
 // which means you can use i.first in place of [...i]
 ```
 
-When your aggregate returns an iterable, and you want values emitted, use [spread] operator after [aggregate]:
+When your aggregate returns an iterable, and you want values emitted, follow up with [spread] operator:
 
 ```ts
 const i = pipe(
