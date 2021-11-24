@@ -1,4 +1,4 @@
-_**Def.** Aggregate - any function that takes accumulated values, to process and return the result._
+_**Def.** Aggregate here is any function that takes accumulated values, to process and return the result._
 
 ## Usage
 
