@@ -42,7 +42,7 @@ const result = [...i]; //=> [1, 2, 3]
 
 ## Concept
 
-There can be any number of aggregate functions, from generic (`sort`, `group`, etc.), to specific ones.
+There can be any number of aggregate-logic functions, from generic (`sort`, `group`, etc.), to specific ones.
 
 What they all have in common is:
 
