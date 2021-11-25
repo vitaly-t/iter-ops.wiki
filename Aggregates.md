@@ -1,4 +1,7 @@
-_**Def.** Aggregate here is any function that takes accumulated values, to process and return the result._
+_**Def.** Aggregate (in this library)_
+
+- _verb /ˈaɡrɪɡeɪt/_ - with reference to operator [aggregate] that does the aggregation
+- _noun /ˈaɡrɪɡət/_ - a function passed into the operator, which operates on accumulated values
 
 ## Usage
 
