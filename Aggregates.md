@@ -1,7 +1,7 @@
 _**Def.** Aggregate (in this library)_
 
 - _verb /ˈaɡrɪɡeɪt/_ - with reference to operator [aggregate] that does the aggregation
-- _noun /ˈaɡrɪɡət/_ - a function passed into the operator, which operates on accumulated values
+- _noun /ˈaɡrɪɡət/_ - a function that operates on accumulated values, and passed in the operator
 
 ## Usage
 
