@@ -6,4 +6,7 @@ Operator `split` is to be the most powerful one in the entire library, and even 
 
 Operator `split` covers a huge variety of practical tasks, to help partition data into sets in a very flexible way.
 
-More is coming here, as I make progress on the operator itself, check back later. It is by far the most complex operator here.
+More is coming here, as I make progress on the operator itself, check back later.
+
+It is by far the most complex operator here. Everything else was a walk in the park by comparison.
+
