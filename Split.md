@@ -1,4 +1,4 @@
-Operator `split` is currently in development in branch [split](https://github.com/vitaly-t/iter-ops/blob/split/src/ops/split.ts).
+Operator `split` is currently being developed in branch [split](https://github.com/vitaly-t/iter-ops/blob/split/src/ops/split.ts).
 
 ---
 
