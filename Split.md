@@ -8,4 +8,12 @@ Operator `split` covers a huge variety of practical tasks, to help partition dat
 
 More is coming here, as I make progress on the operator itself, check back later.
 
+<!--
+Operator [split] offers a versatile way of splitting a sequence into chunks of values,
+allowing for any data logic.
 
+- it provides a callback/predicate to indicate when it is time to splt values;
+- it supports option `toggle` for alternative
+-->
+
+[split]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
