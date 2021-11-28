@@ -7,4 +7,7 @@ By default, split values themselves are skipped. But options `carryStart` and `c
 to indicate if you want start or end split values carried back or forward. Note that in standard `split`
 mode, only `caryEnd` is used, while `toggle` mode uses both `carryStart` and `carryEnd`.
 
+[The source code] contains detailed documentation.
+
 [split]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
+[The source code]::https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
