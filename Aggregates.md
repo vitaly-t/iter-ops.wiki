@@ -14,7 +14,6 @@ const i = pipe(
     aggregate(values => {
        // values = all accumulated values;
        // process values, and return the result...
-
        return 123;
     })
 );
