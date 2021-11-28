@@ -43,6 +43,24 @@ const i = pipe(
 console.log([...i]); //=> [ [ 1, 2 ], [ 3, 4, 5 ] ]
 ```
 
+### Toggle Split
+
+In the default split scenario, we only know one value by which we split the sequence.
+But when we know two split values - start + end, we need to use `toggle` split logic,
+whereby one return of `true` from the predicate marks the beginning, and the next one
+marks the end.
+
+```ts
+const data = [0, 1, 2, 0, 3, 4, 0, 5, 6];
+
+const i = pipe(
+    data,
+    split(value => value === 0, {toggle: true})
+);
+
+console.log([...i]); //=> [ [ 1, 2 ], [ 5, 6 ] ]
+```
+
 ### Paging
 
 To further demonstrate logic and flexibility of operator [split], it lets you replicate operator [page]...
