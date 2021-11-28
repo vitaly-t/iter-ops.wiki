@@ -6,6 +6,7 @@
 * [Iteration State] - iteration state feature
 * [Recipes] - extra code examples
 * [Aggregates] - documentation for aggregates
+* [Split]  - details about the `split` operator
 
 [API]:https://github.com/vitaly-t/iter-ops#api
 [Architecture]:https://github.com/vitaly-t/iter-ops/wiki/Architecture
@@ -13,3 +14,4 @@
 [Error Handling]:https://github.com/vitaly-t/iter-ops/wiki/Error-Handling
 [Iteration State]:https://github.com/vitaly-t/iter-ops/wiki/Iteration-State
 [Aggregates]:https://github.com/vitaly-t/iter-ops/wiki/Aggregates
+[Split]:https://github.com/vitaly-t/iter-ops/wiki/Split
