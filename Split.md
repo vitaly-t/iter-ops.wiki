@@ -1,4 +1,4 @@
-Operator [split] offers a versatile way of partitioning an iterable.
+Operator [split] offers a versatile way of partitioning an iterable object. It is an indispensable unit of logic, particularly when processing binary files as an iterable buffer, as it offers an easy way to split any such buffer into blocks, so you can process it further, while inside a single iteration.
 
 - it takes a predicate, to signal when values are to be split (default `split` logic);
 - it supports option `toggle`, so one signal from predicate starts the new selection, and the next one ends;
@@ -95,3 +95,4 @@ Splitting data into pages of fixed `size`, by calling `page(size)`, is the same 
 [split]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
 [page]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/page.ts
 [The source code]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
+[Buffer]:
