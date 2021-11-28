@@ -53,4 +53,5 @@ Flexibility of operator [split] lets you replicate logic of operator [page]:
  - `split((_, index) => index.list! >= pageSize - 1, {carryEnd: -1})`
 
 [split]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
+[page]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/page.ts
 [The source code]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
