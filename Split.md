@@ -1,4 +1,4 @@
-Operator [split] offers a versatile way of partitioning data.
+Operator [split] offers a versatile way of partitioning an iterable.
 
 - it takes a predicate, to signal when values are to be split (default `split` logic);
 - it supports option `toggle`, so one signal from predicate starts the new selection, and the next one ends;
