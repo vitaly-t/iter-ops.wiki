@@ -12,7 +12,9 @@ const i = pipe(
     iterable,
     ...,
     aggregate(values => {
-       // process list of values, and return the result;
+       // values = all accumulated values;
+       // process values, and return the result...
+
        return 123;
     })
 );
