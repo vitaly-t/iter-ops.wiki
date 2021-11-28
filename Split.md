@@ -9,5 +9,27 @@ mode, only `caryEnd` is used, while `toggle` mode uses both `carryStart` and `ca
 
 [The source code] contains detailed documentation.
 
+## Examples
+
+### Default Split
+
+The example below uses the default split logic, to split an array of numbers:
+
+```ts
+import {pipe, split} from 'iter-ops';
+
+const data = [0, 1, 2, 0, 0, 3, 4, 5];
+
+const i = pipe(
+    data,
+    split(value => value === 0)
+);
+
+console.log([...i]); //=> [ [], [ 1, 2 ], [], [ 3, 4, 5 ] ]
+```
+
+The output is, by design, consistent with the logic of `String.split`, where start/end and middle gaps produce empty elements.
+And since operator split always produces arrays of values, you get empty arrays for gaps.
+
 [split]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
 [The source code]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
