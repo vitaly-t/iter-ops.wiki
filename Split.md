@@ -43,5 +43,14 @@ const i = pipe(
 console.log([...i]); //=> [ [ 1, 2 ], [ 3, 4, 5 ] ]
 ```
 
+### Paging
+
+Flexibility of operator [split] lets you replicate logic of operator [page]:
+
+* Splitting data into pages of fixed `size` / `page(size)` is the same as:
+
+ - `split((_, index) => index.list! >= pageSize, {carryEnd: 1})`
+ - `split((_, index) => index.list! >= pageSize - 1, {carryEnd: -1})`
+
 [split]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
 [The source code]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
