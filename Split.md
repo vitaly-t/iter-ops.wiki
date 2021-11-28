@@ -1,4 +1,4 @@
-Operator [split] offers a versatile way of partitioning an iterable object. It is an indispensable unit of logic, particularly when processing binary files as an iterable buffer, as it offers an easy way to split any such buffer into blocks, so you can process it further, all through a single iteration.
+Operator [split] offers a versatile way of partitioning an iterable object. It is an indispensable unit of logic, particularly when processing binary files as an iterable buffer, as it offers an easy and high-performance way of splitting any such buffer into blocks, so you can process it further, all through a single iteration.
 
 - it takes a predicate, to signal when values are to be split (default `split` logic);
 - it supports option `toggle`, so one signal from predicate starts the new selection, and the next one ends;
