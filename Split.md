@@ -50,7 +50,7 @@ console.log([...i]); //=> [ [ 1, 2 ], [ 3, 4, 5 ] ]
 In the default split scenario, we only know one value, by which we split the sequence.
 But when we know two split values - start + end, we need to use `toggle` logic instead,
 whereby one return of `true` from the predicate marks the beginning, and the next one
-marks the end.
+marks the end of each block.
 
 Below, let's consider `0` as the start of each block, and `1` as the end of each block...
 
