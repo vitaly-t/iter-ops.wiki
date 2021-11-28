@@ -33,7 +33,7 @@ And since operator split always produces arrays of values, you get empty arrays 
 
 If you do not want any such gaps, you can simply filter them out by length, as shown below:
 
-```
+```ts
 const i = pipe(
     data,
     split(value => value === 0),
