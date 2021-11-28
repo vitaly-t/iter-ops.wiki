@@ -50,15 +50,17 @@ But when we know two split values - start + end, we need to use `toggle` logic i
 whereby one return of `true` from the predicate marks the beginning, and the next one
 marks the end.
 
+Below, let's consider `0` as the start of each block, and `1` as the end of each block...
+
 ```ts
-const data = [0, 1, 2, 0, 3, 4, 0, 5, 6];
+const data = [0, 33, 22, 1, 77, 44, 0, 55, 88];
 
 const i = pipe(
     data,
-    split(value => value === 0, {toggle: true})
+    split(value => value === 0 || value === 1, {toggle: true}),
 );
 
-console.log([...i]); //=> [ [ 1, 2 ], [ 5, 6 ] ]
+console.log([...i]); //=> [ [ 33, 22 ], [ 55, 88 ] ]
 ```
 
 ### Paging
