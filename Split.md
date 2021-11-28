@@ -46,7 +46,7 @@ console.log([...i]); //=> [ [ 1, 2 ], [ 3, 4, 5 ] ]
 ### Toggle Split
 
 In the default split scenario, we only know one value, by which we split the sequence.
-But when we know two split values - start + end, we need to use `toggle` split logic,
+But when we know two split values - start + end, we need to use `toggle` logic instead,
 whereby one return of `true` from the predicate marks the beginning, and the next one
 marks the end.
 
