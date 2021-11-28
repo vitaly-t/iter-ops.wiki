@@ -31,5 +31,17 @@ console.log([...i]); //=> [ [], [ 1, 2 ], [], [ 3, 4, 5 ] ]
 The output is, by design, consistent with the logic of `String.split`, where start/end and middle gaps produce empty elements.
 And since operator split always produces arrays of values, you get empty arrays for gaps.
 
+If you do not want any such gaps, you can simply filter them out by length, as shown below:
+
+```
+const i = pipe(
+    data,
+    split(value => value === 0),
+    filter(a => !!a.length)
+);
+
+console.log([...i]); //=> [ [ 1, 2 ], [ 3, 4, 5 ] ]
+```
+
 [split]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
 [The source code]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
