@@ -51,7 +51,7 @@ Splitting data into pages of fixed `size`, by calling `page(size)`, is the same 
 
 * splitting by internal list index, and carrying the split value forward:
   - `split((_, index) => index.list! >= pageSize, {carryEnd: 1})`
-* splitting by internal index - 1, and carrying the split value back:
+* or, splitting by internal index - 1, and carrying the split value back:
   - `split((_, index) => index.list! >= pageSize - 1, {carryEnd: -1})`
 
 [split]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
