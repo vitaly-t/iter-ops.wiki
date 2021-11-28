@@ -7,7 +7,7 @@ Operator [split] offers a versatile way of partitioning an iterable object. It i
 
 By default, split values themselves are skipped. But options `carryStart` and `carryEnd` can change that,
 to indicate if you want start or end split values carried back or forward. Note that in standard `split`
-mode, only `caryEnd` is used, while `toggle` mode uses both `carryStart` and `carryEnd`.
+mode, only `carryEnd` is used, while `toggle` mode uses both `carryStart` and `carryEnd`.
 
 [The source code] contains detailed documentation.
 
