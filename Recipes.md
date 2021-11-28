@@ -6,6 +6,7 @@
 
 * [find (first)](#find-first)
 * [find (last)](#find-last)
+* [forEach](#foreach)
 * [skipUntil](#skipuntil)
 * [skipWhile](#skipwhile)
 * [slice](#slice)
@@ -45,6 +46,10 @@ And if you want `N` last matching values:
 ```ts
 pipe(iterable, filter(condition), takeLast(N))
 ```
+
+### forEach
+
+Operator [tap] offers the same logic, to tap into each value, without changing the output.
 
 ### skipUntil
 
@@ -96,3 +101,4 @@ Taking while `predicate` is returning `true` is the same as to `stop` once `pred
 `takeWhile(predicate)` => `stop(!predicate)`, i.e. reversed `predicate` logic
 
 [API]:https://github.com/vitaly-t/iter-ops#api
+[tap]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/tap.ts
