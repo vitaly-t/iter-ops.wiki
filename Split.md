@@ -96,7 +96,7 @@ Splitting data into pages of fixed `size`, by calling `page(size)`, is the same 
 
 ### Afterword
 
-Although the general `split` logic works only with single-value split values, it is possible to work-around it,
+Although the general `split` logic works only with single-value splits, it is possible to work-around it,
 and handle multi-value splits, by using parameter `state` (third parameter of the predicate = iteration session state), to buffer extra
 split values.
 
