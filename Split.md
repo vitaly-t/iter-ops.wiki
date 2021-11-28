@@ -97,7 +97,7 @@ Splitting data into pages of fixed `size`, by calling `page(size)`, is the same 
 ### Afterword
 
 Although the general `split` logic works only with single-value split values, it is possible to work-around it,
-and handle multi-value splits, by using parameter `state` (third parameter of the predicate), to buffer extra
+and handle multi-value splits, by using parameter `state` (third parameter of the predicate = iteration session state), to buffer extra
 split values.
 
 [split]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
