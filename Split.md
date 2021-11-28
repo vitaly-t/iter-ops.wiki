@@ -50,9 +50,9 @@ To further demonstrate logic and flexibility of operator [split], it lets you re
 Splitting data into pages of fixed `size`, by calling `page(size)`, is the same as:
 
 * splitting by internal list index, and carrying the split value forward:
-  - `split((_, index) => index.list! >= pageSize, {carryEnd: 1})`
+  - `split((_, index) => index.list! >= size, {carryEnd: 1})`
 * or, splitting by internal list index - 1, and carrying the split value back:
-  - `split((_, index) => index.list! >= pageSize - 1, {carryEnd: -1})`
+  - `split((_, index) => index.list! >= size - 1, {carryEnd: -1})`
 
 [split]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
 [page]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/page.ts
