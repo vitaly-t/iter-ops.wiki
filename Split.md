@@ -10,4 +10,4 @@ mode, only `caryEnd` is used, while `toggle` mode uses both `carryStart` and `ca
 [The source code] contains detailed documentation.
 
 [split]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
-[The source code]::https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
+[The source code]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
