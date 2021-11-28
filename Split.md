@@ -45,7 +45,7 @@ console.log([...i]); //=> [ [ 1, 2 ], [ 3, 4, 5 ] ]
 
 ### Paging
 
-To further demonstrate flexibility of operator [split], it lets you replicate logic of operator [page]...
+To further demonstrate logic flexibility of operator [split], it lets you replicate operator [page]...
 
 Splitting data into pages of fixed `size` / `page(size)` is the same as:
 
