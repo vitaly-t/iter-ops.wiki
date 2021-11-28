@@ -66,6 +66,17 @@ console.log([...i]); //=> [ [ 33, 22 ], [ 55, 88 ] ]
 Above, we skipped `[77, 44]` as being outside any toggle block. And the last block `[55, 88]` was included, even though it didn't close,
 which is consistent with the general split logic.
 
+Let's say, we want both `0` and `1` included into the same block, because they also represent valid block values:
+
+```ts
+const i = pipe(
+    data,
+    split(value => value === 0 || value === 1, {toggle: true, carryStart: 1, carryEnd: -1}),
+);
+
+console.log([...i]); //=> [ [ 0, 33, 22, 1 ], [ 0, 55, 88 ] ]
+```
+
 ### Paging
 
 To further demonstrate logic and flexibility of operator [split], it lets you replicate operator [page]...
