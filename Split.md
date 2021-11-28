@@ -22,7 +22,7 @@ const data = [0, 1, 2, 0, 0, 3, 4, 5];
 
 const i = pipe(
     data,
-    split(v => v === 0)
+    split(v => v === 0) // split on value 0
 );
 
 console.log([...i]); //=> [ [], [ 1, 2 ], [], [ 3, 4, 5 ] ]
@@ -36,8 +36,8 @@ If you do not want any such gaps, you can simply filter them out by length, as s
 ```ts
 const i = pipe(
     data,
-    split(v => v === 0),
-    filter(a => !!a.length)
+    split(v => v === 0), // split on value 0
+    filter(a => !!a.length) // skip empty arrays
 );
 
 console.log([...i]); //=> [ [ 1, 2 ], [ 3, 4, 5 ] ]
@@ -57,7 +57,7 @@ const data = [0, 33, 22, 1, 77, 44, 0, 55, 88];
 
 const i = pipe(
     data,
-    split(v => v === 0 || v === 1, {toggle: true}),
+    split(v => v === 0 || v === 1, {toggle: true}), // toggle-split in blocks with border values 0 and 1
 );
 
 console.log([...i]); //=> [ [ 33, 22 ], [ 55, 88 ] ]
@@ -71,6 +71,8 @@ Let's say, we want both `0` and `1` included into the same block, because they a
 ```ts
 const i = pipe(
     data,
+    // toggle-split in blocks with border values 0 and 1,
+    // plus carry each block start forward, and carry each block end back:
     split(v => v === 0 || v === 1, {toggle: true, carryStart: 1, carryEnd: -1}),
 );
 
