@@ -81,7 +81,7 @@ const i = pipe(
 console.log([...i]); //=> [ [ 0, 33, 22, 1 ], [ 0, 55, 88 ] ]
 ```
 
-See [SplitValueCarry](https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts#L73).
+See [SplitValueCarry](https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts#L67).
 
 ### Paging
 
