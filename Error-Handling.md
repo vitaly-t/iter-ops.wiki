@@ -1,4 +1,4 @@
-When used for synchronous iterables, you can always resort to the regular `try/catch` at the point where iteration
+When used for synchronous iterables, you can resort to the regular `try/catch` at the point where iteration
 is triggered in your code. This however presents some problems:
 
 * Reusable iterables can trigger different errors, depending on usage + input data, which means manual error handling will be required
