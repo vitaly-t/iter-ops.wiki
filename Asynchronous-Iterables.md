@@ -9,7 +9,7 @@ Two special cases - operators [defaultEmpty] and [concat] make it possible to vi
 
 Note that the opposite case isn't true, i.e. when the source iterable is asynchronous, operators [defaultEmpty] and [concat] can inject both asynchronous and synchronous iterables, and all will be processed correctly, because addition of synchronous iterables to the pipeline doesn't change anything, they just will work fine alongside asynchronous iterables.
 
-Just something to keep an eye on.
+Just something to keep an eye on ;)
 
 [defaultEmpty]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/default-empty.ts
 [concat]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/concat.ts
