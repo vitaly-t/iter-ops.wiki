@@ -1,4 +1,4 @@
-Asynchronous iterables are fully supported by the library, with some considerations, as below.
+Asynchronous iterables are fully supported by the library (though currently in Beta), with some considerations, as below.
 
 The library enforces pipeline result to be consistent with the source iterable type:
 
