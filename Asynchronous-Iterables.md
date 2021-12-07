@@ -5,7 +5,9 @@ The library enforces pipeline result to be consistent with the source iterable t
 * When the source iterable is synchronous, the end result must be synchronous
 * When the source iterable is asynchronous, the end result must be asynchronous
 
-Two special cases - operators [defaultEmpty] and [concat] make it possible to violate that rule, because they accept both synchronous and asynchronous iterables as parameters.
+Two special cases - operators [defaultEmpty] and [concat] make it possible to violate that rule, because they accept both synchronous and asynchronous iterables as parameters. When the source iterable of the pipeline is synchronous, and you use [defaultEmpty] or [concat] to inject asynchronous iterables, the pipeline result will still be cast as synchronous, while the asynchronous iterables passed in will be processed as mere values, not as iterables.
+
+Just something to keep an eye on.
 
 [defaultEmpty]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/default-empty.ts
 [concat]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/concat.ts
