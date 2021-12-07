@@ -1,9 +1,10 @@
-Due to the synchronous nature of iterables here, you can always resort to the regular `try/catch` at the point where iteration
+When used for synchronous iterables, you can always resort to the regular `try/catch` at the point where iteration
 is triggered in your code. This however presents some problems:
 
 * Reusable iterables can trigger different errors, depending on usage + input data, which means manual error handling will be required
   at every point of triggering an iteration.
 * Verbose error-handling coding around every use of iterables is a fairly poor and time-consuming practice.
+* It doesn't quite work for asynchronous iterables, which this library supports
 
 That's why here we are covering error handling strictly during/inside iteration, as values are retrieved one by one.
 This library supports explicit + implicit ways of handling iteration errors, as documented below.
