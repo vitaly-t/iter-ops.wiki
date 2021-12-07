@@ -5,7 +5,7 @@ The library enforces pipeline result to be consistent with the source iterable t
 * When the source iterable is synchronous, the end result must be synchronous
 * When the source iterable is asynchronous, the end result must be asynchronous
 
-Two special cases - operators [defaultEmpty] and [concat] make it possible to violate that rule, because they accept both synchronous and asynchronous iterables as parameters. When the source iterable of the pipeline is synchronous, and you use [defaultEmpty] or [concat] to inject asynchronous iterables (by mistake), the pipeline result will still be cast as synchronous, while the asynchronous iterables passed in will be processed as mere values, not as iterables.
+Two special cases - operators [defaultEmpty] and [concat] make it possible to violate that rule, because they accept both synchronous and asynchronous iterables as parameters. When the source iterable of the pipeline is synchronous, and you use [defaultEmpty] or [concat] to inject asynchronous iterables (by mistake), the pipeline result will still be cast as synchronous, while the asynchronous iterables passed in will be processed as mere values, and not as iterables.
 
 Not that the opposite cases isn't true, i.e. when the source iterable is asynchronous, operators [defaultEmpty] and [concat] can inject both asynchronous and synchronous iterables, and both will be processed correctly, because addition of synchronous iterables to the pipeline doesn't change anything, they just will work alongside asynchronous iterables.
 
