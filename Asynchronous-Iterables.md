@@ -19,7 +19,7 @@ import {pipe, toAsync, delay} from 'iter-ops';
 const values = [1, 2, 3, 4, 5];
 
 const i = pipe(
-    toAsync(values), // make the source asynchronous
+    toAsync(values), // make the source iterable asynchronous
     delay(1000)
 );
 
