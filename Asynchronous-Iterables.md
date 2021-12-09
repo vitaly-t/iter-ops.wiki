@@ -9,4 +9,8 @@ Some operators (`concat`, `defaultEmpty`, `aggregate`) make it possible to viola
 
 Note that the opposite isn't true, i.e. when the source iterable is asynchronous, you can inject both synchronous and asynchronous iterables, and all will be processed correctly, because addition of synchronous iterables to an asynchronous pipeline doesn't change anything, they will work fine alongside asynchronous iterables.
 
-Just something to keep an eye on ;)
+But if you actually want to add asynchronous operators to a synchronous pipeline, use [toAsync] to make the source asynchronous.
+
+[toAsync]:https://github.com/vitaly-t/iter-ops/blob/main/src/helpers.ts
+
+
