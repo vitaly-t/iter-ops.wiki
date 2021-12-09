@@ -14,6 +14,8 @@ To use asynchronous operators inside a synchronous pipeline, use [toAsync] to ma
 **Example**
 
 ```ts
+import {pipe, toAsync, delay} from 'iter-ops';
+
 const values = [1, 2, 3, 4, 5];
 
 const i = pipe(
