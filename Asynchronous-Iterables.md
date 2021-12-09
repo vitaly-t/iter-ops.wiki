@@ -1,4 +1,4 @@
-Asynchronous iterables are fully supported by the library, with some considerations, as below.
+[Asynchronous Iterables] are fully supported by the library, with some considerations, as below.
 
 The library enforces consistency of the pipeline result with the source iterable type:
 
@@ -29,5 +29,5 @@ for await(const a of i) {
 ```
 
 [toAsync]:https://github.com/vitaly-t/iter-ops/blob/main/src/helpers.ts
-
+[Asynchronous Iterables]:https://github.com/vitaly-t/iter-ops/tree/main/src/ops/async
 
