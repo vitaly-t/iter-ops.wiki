@@ -11,6 +11,21 @@ Note that the opposite isn't true, i.e. when the source iterable is asynchronous
 
 But if you actually want to add asynchronous operators to a synchronous pipeline, use [toAsync] to make the source asynchronous.
 
+**Example**
+
+```ts
+const values = [1, 2, 3, 4, 5];
+
+const i = pipe(
+    toAsync(values),
+    delay(1000)
+);
+
+for await(const a of i) {
+    console.log(a); // will show numbers with 1s delay between them
+}
+```
+
 [toAsync]:https://github.com/vitaly-t/iter-ops/blob/main/src/helpers.ts
 
 
