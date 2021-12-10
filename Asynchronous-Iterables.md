@@ -20,7 +20,7 @@ const values = [1, 2, 3, 4, 5];
 
 const i = pipe(
     toAsync(values), // make the source iterable asynchronous
-    delay(1000) // now we can also use asynchronous operators here
+    delay(1000) // now we can use asynchronous operators here
 );
 
 for await(const a of i) {
