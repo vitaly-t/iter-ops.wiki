@@ -56,6 +56,6 @@ By separating synchronous processing pipeline from asynchronous one, in the abov
 
 ### Native JavaScript Protocol
 
-This library operates on JavaScript native types (sync and async iterables), and outputs the same. This means no integration commitment, you can make use of the library in any context, without creating any compatibility concerns.
+This library operates on JavaScript native types (sync and async iterables), and outputs the same. This means, no integration commitment, you can make use of the library in any context, without creating any compatibility concerns.
 
 [Benchmarks]:https://github.com/vitaly-t/iter-ops/tree/main/benchmarks
