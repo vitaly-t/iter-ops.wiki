@@ -2,7 +2,7 @@ _Key reasons of why you might want to use this library..._
 
 ### Native JavaScript Protocol
 
-This library operates on JavaScript native types (sync and async iterables), and outputs the same. This means, no integration commitment, you can make use of the library in any context, without creating any compatibility concerns.
+This library operates on JavaScript native types (sync and async iterables), and outputs the same. This means, no integration commitment, you can make use of the library in any context, without imposing any compatibility concerns.
 
 * Every synchronous pipeline always produces a [synchronous iterable](https://javascript.info/iterable)
 * Every asynchronous pipeline always produces an [asynchronous iterable](https://javascript.info/async-iterators-generators#async-iterables)
