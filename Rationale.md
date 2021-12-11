@@ -1,5 +1,12 @@
 _Key reasons of why you might want to use this library..._
 
+### Native JavaScript Protocol
+
+This library operates on JavaScript native types (sync and async iterables), and outputs the same. This means, no integration commitment, you can make use of the library in any context, without creating any compatibility concerns.
+
+* Every synchronous pipeline always produces a [synchronous iterable](https://javascript.info/iterable)
+* Every asynchronous pipeline always produces an [asynchronous iterable](https://javascript.info/async-iterators-generators#async-iterables)
+
 ### Clear separation of synchronous and asynchronous processing
 
 If you look at the [Benchmarks], synchronous iteration can outperform asynchronous 200x times over. This is a strong indication of just how bad an idea it is to treat synchronous and asynchronous sequences as one. And yet, this exactly what you are getting within frameworks like `rxjs` and some others, where performance is sacrificed to the convenience of processing unification.
@@ -53,9 +60,5 @@ for await(const a of k) {
 ```
 
 By separating synchronous processing pipeline from asynchronous one, in the above scenario of filtering through a lot of initial data, before asynchronous processing, we can achieve performance increase of easily 100 times over.
-
-### Native JavaScript Protocol
-
-This library operates on JavaScript native types (sync and async iterables), and outputs the same. This means, no integration commitment, you can make use of the library in any context, without creating any compatibility concerns.
 
 [Benchmarks]:https://github.com/vitaly-t/iter-ops/tree/main/benchmarks
