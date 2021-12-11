@@ -100,5 +100,5 @@ Taking while `predicate` is returning `true` is the same as to `stop` once `pred
 
 `takeWhile(predicate)` => `stop(!predicate)`, i.e. reversed `predicate` logic
 
-[API]:https://github.com/vitaly-t/iter-ops#api
-[tap]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/tap.ts
+[API]:https://vitaly-t.github.io/iter-ops
+[tap]:https://vitaly-t.github.io/iter-ops/modules.html#tap
