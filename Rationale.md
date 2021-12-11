@@ -13,7 +13,7 @@ This separation also has a profound impact on performance, as explained below.
 
 If you look at the [Benchmarks], synchronous iteration can outperform asynchronous 200x times over. This is a strong indication of just how bad an idea it is to process synchronous and asynchronous sequences as one. And yet, this is the path many frameworks are taking, sacrificing performance to the convenience of processing unification.
 
-Also, in the real world applications, the amount of asynchronous processing will always be significantly lower than synchronous. Ignoring this means throwing performance and scalability under the bus. To design a good product, you need a clear picture of your data flow, in order to be able to improve on performance and scalability efficiently, and that does require separation of synchronous and asynchronous layers in your data processing.
+What makes matter worse, is that in the real world applications, the amount of asynchronous processing is significantly lower than synchronous. Ignoring this means throwing performance and scalability under the bus. To design a good product, you need a clear picture of your data flow, in order to be able to improve on performance and scalability efficiently, and that does require separation of synchronous and asynchronous layers in your data processing.
 
 To illustrate this, let's start with a bad code example:
 
