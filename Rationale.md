@@ -6,6 +6,20 @@ If you look at the [Benchmarks], synchronous iteration can outperform asynchrono
 
 Also, in the real world applications, the amount of asynchronous processing will always be significantly lower than synchronous. Ignoring this means throwing performance and scalability under the bus. To design a good product, you need a clear picture of your data flow, in order to be able to improve on performance and scalability efficiently, and that does require separation of synchronous and asynchronous layers in your data processing.
 
+Let's consider a good vs bad code examples below.
 
+```ts
+import {pipe, toAsync, filter, distinct, map, wait} from 'iter-ops';
+
+const data = [12, 32, 357, ...]; // million items or so
+
+const i = pipe(
+    toAsync(data), // make syncronous
+    filter(a => a % 3 === 0), // take only numbers divisible by 3
+    distinct(), // remove duplicates
+    map(a => service.process(a)), // use async service, which returns Promise
+    wait() // resolve each promise
+);
+```
 
 [Benchmarks]:https://github.com/vitaly-t/iter-ops/tree/main/benchmarks
