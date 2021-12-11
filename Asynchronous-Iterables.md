@@ -28,6 +28,5 @@ for await(const a of i) {
 }
 ```
 
-[toAsync]:https://github.com/vitaly-t/iter-ops/blob/main/src/helpers.ts
+[toAsync]:https://vitaly-t.github.io/iter-ops/modules.html#toAsync
 [Asynchronous Iterables]:https://github.com/vitaly-t/iter-ops/tree/main/src/ops/async
-
