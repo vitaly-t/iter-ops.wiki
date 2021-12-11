@@ -2,7 +2,7 @@ If you look at the [Benchmarks], synchronous iteration can outperform asynchrono
 
 Also, in the real world applications, the amount of asynchronous processing will always be significantly lower than synchronous. Ignoring this means throwing performance and scalability under the bus. To design a good product, you need a clear picture of your data flow, in order to be able to improve on performance and scalability efficiently, and that does require separation of synchronous and asynchronous layers in your data processing.
 
-Let's consider a good vs bad code examples below.
+Let's consider a bad vs good code examples below.
 
 ```ts
 import {pipe, toAsync, filter, distinct, map, wait} from 'iter-ops';
