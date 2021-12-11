@@ -7,7 +7,7 @@ This library operates on JavaScript native types (sync and async iterables), and
 * Every synchronous pipeline produces a native [synchronous iterable](https://javascript.info/iterable)
 * Every asynchronous pipeline produces a native [asynchronous iterable](https://javascript.info/async-iterators-generators#async-iterables)
 
-This separation goes in deeper, with the following considerations.
+This separation also has a profound impact on performance, as explained below.
 
 ### Clear separation of synchronous and asynchronous processing
 
