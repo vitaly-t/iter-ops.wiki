@@ -63,6 +63,6 @@ for await(const a of k) {
 
 By separating synchronous processing pipeline from asynchronous one, in the above scenario of filtering through a lot of initial data, before asynchronous processing, we can achieve performance increase of easily 100x times over.
 
-This library keeps things separately, both through explicit type control and run-time, so there is never any confusion of whether you're doing synchronous or asynchronous data processing at any given place.
+This library keeps things separately, both through explicit type control and run-time, so there is never any confusion of whether you're doing synchronous or asynchronous data processing at any given time.
 
 [Benchmarks]:https://github.com/vitaly-t/iter-ops/tree/main/benchmarks
