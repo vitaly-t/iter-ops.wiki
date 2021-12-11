@@ -1,5 +1,6 @@
 **Available Resources:**
 
+* [Rationale] - why use this library
 * [API] - list of all supported operators
 * [Architecture] - some notes on the architecture
 * [Error Handling] - how to handle errors
@@ -17,3 +18,4 @@
 [Aggregates]:https://github.com/vitaly-t/iter-ops/wiki/Aggregates
 [Split]:https://github.com/vitaly-t/iter-ops/wiki/Split
 [Asynchronous Iterables]:https://github.com/vitaly-t/iter-ops/wiki/Asynchronous-Iterables
+[Rationale]:https://github.com/vitaly-t/iter-ops/wiki/Rationale
