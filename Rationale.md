@@ -26,9 +26,9 @@ for await(const a of i) {
 }
 ```
 
-The above makes a good example of how not to write code. We take a large amount of synchronous data, and start processing it as an asynchronous sequence.
+The above makes a good example of how not to write code.
 
-Here's what the good code should look like:
+And here's what the good code should look like:
 
 ```ts
 import {pipe, toAsync, filter, distinct, map, wait} from 'iter-ops';
