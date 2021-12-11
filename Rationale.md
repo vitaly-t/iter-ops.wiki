@@ -54,4 +54,10 @@ for await(const a of k) {
 
 By separating synchronous processing pipeline from asynchronous one, in the above scenario of filtering through a lot of initial data, before asynchronous processing, we can achieve performance increase of easily 100 times over.
 
+### Native JavaScript Protocol
+
+This library operates on JavaScript native types (sync and async iterables), and outputs the same.
+
+This means, no integration commitment, you can make use of the library in any context, without creating compatibility concerns.
+
 [Benchmarks]:https://github.com/vitaly-t/iter-ops/tree/main/benchmarks
