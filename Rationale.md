@@ -22,7 +22,7 @@ for await(const a of i) {
 }
 ```
 
-The above makes a good example of how not to write code. And here's what the good code should look like:
+The above makes a good example of how not to write code. And here's what a good code should look like:
 
 ```ts
 import {pipe, toAsync, filter, distinct, map, wait} from 'iter-ops';
