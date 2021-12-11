@@ -38,7 +38,7 @@ const i = pipe(
 
 // asynchronous pipeline:
 const k = pipe(
-    toAsync(i),
+    toAsync(i), // enable async processing
     map(a => service.process(a)),
     wait()
 );
