@@ -28,7 +28,7 @@ const i = pipe(
     distinct(), // remove duplicates
     map(a => service.process(a)), // use async service, which returns Promise
     wait() // resolve each promise
-);
+); // inferred type = AsyncIterableExt
 
 for await(const a of i) {
     console.log(a); // show resolved data
@@ -47,14 +47,14 @@ const i = pipe(
     data,
     filter(a => a % 3 === 0),
     distinct()
-);
+); // inferred type = IterableExt
 
 // asynchronous pipeline:
 const k = pipe(
     toAsync(i), // enable async processing
     map(a => service.process(a)),
     wait()
-);
+); // inferred type = AsyncIterableExt
 
 for await(const a of k) {
     console.log(a); // show resolved data
