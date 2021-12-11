@@ -14,4 +14,4 @@ const i = pipe(
 );
 ```
 
-[IterationState]:https://github.com/vitaly-t/iter-ops/blob/main/src/types.ts#L88
+[IterationState]:https://vitaly-t.github.io/iter-ops/modules.html#IterationState
