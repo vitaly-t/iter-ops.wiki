@@ -26,4 +26,32 @@ for await(const a of i) {
 }
 ```
 
+The above makes a good example of how not to write code. We take a large amount of synchronous data, and start processing it as an asynchronous sequence.
+
+Here's what the good code should look like:
+
+```ts
+import {pipe, toAsync, filter, distinct, map, wait} from 'iter-ops';
+
+const data = [12, 32, 357, ...]; // million items or so
+
+// syncronous pipeline:
+const i = pipe(
+    data,
+    filter(a => a % 3 === 0),
+    distinct()
+);
+
+// asynchronous pipeline:
+const k = pipe(
+    toAsync(i),
+    map(a => service.process(a)),
+    wait()
+);
+
+for await(const a of k) {
+    console.log(a); // show resolved data
+}
+```
+
 [Benchmarks]:https://github.com/vitaly-t/iter-ops/tree/main/benchmarks
