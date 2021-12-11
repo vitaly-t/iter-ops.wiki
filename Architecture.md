@@ -36,4 +36,4 @@ function buildPipeline(data: Iterable<number>, unique?: boolean) {
 }
 ```
 
-[pipe]:https://github.com/vitaly-t/iter-ops/blob/main/src/pipe.ts
+[pipe]:https://vitaly-t.github.io/iter-ops/modules.html#pipe
