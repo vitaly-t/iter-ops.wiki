@@ -20,6 +20,10 @@ const i = pipe(
     map(a => service.process(a)), // use async service, which returns Promise
     wait() // resolve each promise
 );
+
+for await(const a of i) {
+    console.log(a); // show resolved data
+}
 ```
 
 [Benchmarks]:https://github.com/vitaly-t/iter-ops/tree/main/benchmarks
