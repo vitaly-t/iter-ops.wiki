@@ -7,6 +7,8 @@ This library operates on JavaScript native types (sync and async iterables), and
 * Every synchronous pipeline produces a native [synchronous iterable](https://javascript.info/iterable)
 * Every asynchronous pipeline produces a native [asynchronous iterable](https://javascript.info/async-iterators-generators#async-iterables)
 
+This separation goes in deeper, with the following considerations.
+
 ### Clear separation of synchronous and asynchronous processing
 
 If you look at the [Benchmarks], synchronous iteration can outperform asynchronous 200x times over. This is a strong indication of just how bad an idea it is to treat synchronous and asynchronous sequences as one. And yet, this exactly what you are getting within frameworks like `rxjs` and some others, where performance is sacrificed to the convenience of processing unification.
