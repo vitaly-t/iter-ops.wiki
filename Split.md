@@ -9,8 +9,6 @@ By default, split values themselves are skipped. But options `carryStart` and `c
 to indicate if you want start or end split values carried back or forward. Note that in standard `split`
 mode, only `carryEnd` is used, while `toggle` mode uses both `carryStart` and `carryEnd`.
 
-[The source code] contains detailed documentation.
-
 ## Examples
 
 ### Default Split
@@ -81,11 +79,11 @@ const i = pipe(
 console.log([...i]); //=> [ [ 0, 33, 22, 1 ], [ 0, 55, 88 ] ]
 ```
 
-See [SplitValueCarry](https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts#L67).
+See [SplitValueCarry].
 
 ### Paging
 
-To further demonstrate logic and flexibility of operator [split], it lets you replicate operator [page]...
+To further demonstrate the logic and flexibility of operator [split], it lets you replicate operator [page]...
 
 Splitting data into pages of fixed `size`, by calling `page(size)`, is the same as:
 
@@ -100,6 +98,6 @@ Although the general `split` logic works only with single-value splits, it is po
 and handle multi-value splits, by using parameter `state` (third parameter of the predicate = iteration session state), to buffer extra
 split values.
 
-[split]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
-[page]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/page.ts
-[The source code]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/split.ts
+[split]:https://vitaly-t.github.io/iter-ops/modules.html#split
+[page]:https://vitaly-t.github.io/iter-ops/modules.html#page
+[SplitValueCarry]:https://vitaly-t.github.io/iter-ops/enums/SplitValueCarry.html
