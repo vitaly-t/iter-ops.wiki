@@ -35,7 +35,7 @@ for await(const a of i) {
 }
 ```
 
-And here's what a good code should look like:
+And here's what a good version of the same code should look:
 
 ```ts
 import {pipe, toAsync, filter, distinct, map, wait} from 'iter-ops';
