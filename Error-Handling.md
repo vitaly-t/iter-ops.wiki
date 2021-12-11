@@ -29,7 +29,7 @@ pipe(iterable, ...operators, catchError((error, ctx) => {
 Parameters passed into the error handler:
 
 * `error` - the original error that was thrown;
-* `ctx` - iteration error context - see [IErrorContext](https://github.com/vitaly-t/iter-ops/blob/main/src/types.ts#L4) type.
+* `ctx` - iteration error context - see [IErrorContext] type.
 
 When the handler wants to provide an alternative iteration value, it has to call `ctx.emit(value)`.
 
@@ -72,4 +72,5 @@ pipe(iterable, ...operators)
 // pipe(iterable, ...operators, catchError, catchError, catchError);
 ```
 
-[catchError]:https://github.com/vitaly-t/iter-ops/blob/main/src/ops/catch-error.ts
+[catchError]:https://vitaly-t.github.io/iter-ops/modules.html#catchError
+[IErrorContext]:https://vitaly-t.github.io/iter-ops/interfaces/IErrorContext.html
