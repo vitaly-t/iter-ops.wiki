@@ -1,4 +1,4 @@
-_Key reasons of why you might want to use this library._
+_Key reasons of why you might want to use this library..._
 
 ### Clear separation of synchronous and asynchronous processing
 
