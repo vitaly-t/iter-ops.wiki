@@ -14,7 +14,7 @@ import {pipe, toAsync, filter, distinct, map, wait} from 'iter-ops';
 const data = [12, 32, 357, ...]; // million items or so
 
 const i = pipe(
-    toAsync(data), // make syncronous
+    toAsync(data), // make asynchronous
     filter(a => a % 3 === 0), // take only numbers divisible by 3
     distinct(), // remove duplicates
     map(a => service.process(a)), // use async service, which returns Promise
