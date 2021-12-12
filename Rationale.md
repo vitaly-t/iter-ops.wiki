@@ -67,7 +67,7 @@ This library keeps things separately, both through explicit type control and run
 
 ### Iteration Session
 
-Operators in this library support iteration session, which lets you persist additional processing logic, for a more complex scenario.
+Operators in this library support iteration state/session ([IterationState]), which lets you persist additional processing logic, for a more complex scenario.
 
 In the example below, we use iteration session of the [filter] operator, to remove repeated values (do not confuse with [distinct], which removes all duplicates).
 
@@ -87,3 +87,4 @@ const i = pipe(
 [Benchmarks]:https://github.com/vitaly-t/iter-ops/tree/main/benchmarks
 [distinct]:https://vitaly-t.github.io/iter-ops/index.html#distinct
 [filter]:https://vitaly-t.github.io/iter-ops/index.html#filter
+[IterationState]:https://vitaly-t.github.io/iter-ops/index.html#IterationState
