@@ -65,7 +65,7 @@ By separating synchronous processing pipeline from asynchronous one, in the abov
 
 This library keeps things separately, both through explicit type control and run-time, so there is never any confusion of whether you're doing synchronous or asynchronous data processing at any given time.
 
-### Iteration Session
+### Iteration Sessions
 
 Operators in this library support iteration state/session ([IterationState]), which lets you persist additional processing logic, during iteration session, for a more complex processing logic.
 
