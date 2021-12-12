@@ -67,7 +67,7 @@ This library keeps things separately, both through explicit type control and run
 
 ### Iteration Session
 
-Operators in this library support iteration state/session ([IterationState]), which lets you persist additional processing logic, during iteration session, for a more complex scenario.
+Operators in this library support iteration state/session ([IterationState]), which lets you persist additional processing logic, during iteration session, for a more complex processing logic.
 
 In the example below, we use iteration session of the [filter] operator, to remove repeated values (do not confuse with [distinct], which removes all duplicates).
 
