@@ -65,4 +65,25 @@ By separating synchronous processing pipeline from asynchronous one, in the abov
 
 This library keeps things separately, both through explicit type control and run-time, so there is never any confusion of whether you're doing synchronous or asynchronous data processing at any given time.
 
+### Iteration Session
+
+Operators in this library support iteration session, which lets you persist additional processing logic, for a more complex scenario.
+
+In the example below, we use iteration session of the [filter] operator, to remove repeated values (do not confuse with [distinct], which removes all duplicates).
+
+```ts
+const i = pipe(
+    iterable,
+    filter((value, index, state) => {
+        if(value === state.previousValue) {
+            return false;
+        }
+        state.previousValue = value;
+        return true;
+    })
+);
+```
+
 [Benchmarks]:https://github.com/vitaly-t/iter-ops/tree/main/benchmarks
+[distinct]:https://vitaly-t.github.io/iter-ops/index.html#distinct
+[filter]:https://vitaly-t.github.io/iter-ops/index.html#filter
