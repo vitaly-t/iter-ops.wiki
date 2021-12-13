@@ -78,7 +78,7 @@ Error handling here is for the iteration itself. When an iteration error occurs,
 
 ```ts
 .catch(err => {
-    console.log(err?.message); // log the error somewhere
+    console.log(err); // log the error somewhere
     throw e; // re-throw the error, to exit the iteration
 })
 ```
