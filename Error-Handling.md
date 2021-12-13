@@ -72,5 +72,16 @@ pipe(iterable, ...operators)
 // pipe(iterable, ...operators, catchError, catchError, catchError);
 ```
 
+### Tips
+
+Error handling here is for the iteration itself. When an iteration error occurs, it usually means method `next` in one of the iterators threw an error, and as such, it will continue doing so repeatedly. So, if you just handle the error, but without re-throwing it, you are likely to end up with the error being reported in a circle. In order to avoid it, and to quit the iteration, simply re-throw the error:
+
+```ts
+.catchError(err => {
+    console.log(err?.message); // log the error somewhere
+    throw e; // re-throw the error, to exit the iteration
+})
+```
+
 [catchError]:https://vitaly-t.github.io/iter-ops/modules.html#catchError
 [IErrorContext]:https://vitaly-t.github.io/iter-ops/interfaces/IErrorContext.html
