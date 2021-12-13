@@ -78,7 +78,7 @@ Error handling here is for the iteration itself. When an iteration error occurs,
 
 There are two ways to avoid it...
 
-First is, you can simply re-throw the error:
+First, you can simply re-throw the error:
 
 ```ts
 .catch(err => {
