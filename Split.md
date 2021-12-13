@@ -98,6 +98,6 @@ Although the general `split` logic works only with single-value splits, it is po
 and handle multi-value splits, by using parameter `state` (third parameter of the predicate = iteration session state), to buffer extra
 split values.
 
-[split]:https://vitaly-t.github.io/iter-ops/modules.html#split
-[page]:https://vitaly-t.github.io/iter-ops/modules.html#page
+[split]:https://vitaly-t.github.io/iter-ops/index.html#split
+[page]:https://vitaly-t.github.io/iter-ops/index.html#page
 [SplitValueCarry]:https://vitaly-t.github.io/iter-ops/enums/SplitValueCarry.html
