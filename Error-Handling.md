@@ -98,6 +98,6 @@ A smarter way is to re-throw after detecting a repeated error. This is why we ha
 })
 ```
 
-[catchError]:https://vitaly-t.github.io/iter-ops/modules.html#catchError
+[catchError]:https://vitaly-t.github.io/iter-ops/index.html#catchError
 [IErrorContext]:https://vitaly-t.github.io/iter-ops/interfaces/IErrorContext.html
 [repeats]:https://vitaly-t.github.io/iter-ops/interfaces/IErrorContext.html#repeats
