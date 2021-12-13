@@ -87,7 +87,7 @@ First is, you can simply re-throw the error:
 })
 ```
 
-A smarter way is to re-throw after detecting that an error is being repeated. This is why we have [repeats] property in the error context object:
+A smarter way is to re-throw after detecting a repeated error. This is why we have [repeats] property in the error context object:
 
 ```ts
 .catch((err, ctx) => {
