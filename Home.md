@@ -5,6 +5,7 @@
 * [Architecture] - some notes on the architecture
 * [Error Handling] - how to handle errors
 * [Iteration State] - iteration state feature
+* [Iterators] - considerations about iterators
 * [Asynchronous Iterables] - specific considerations
 * [Recipes] - extra code examples
 * [Aggregates] - documentation for aggregates
@@ -19,3 +20,4 @@
 [Split]:https://github.com/vitaly-t/iter-ops/wiki/Split
 [Asynchronous Iterables]:https://github.com/vitaly-t/iter-ops/wiki/Asynchronous-Iterables
 [Rationale]:https://github.com/vitaly-t/iter-ops/wiki/Rationale
+[Iterators]:https://github.com/vitaly-t/iter-ops/wiki/Iterators
