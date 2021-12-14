@@ -34,7 +34,7 @@ toIterable(it2); // inferred type: AsyncIterable<number>
 Note that function [toIterable] triggers iteration, to get the first value - the only way to tell the type of iterator.
 And if the iterator throws, you'll have an error outside the pipeline.
 
-The function has a safety check, to simply return the input, if it is already an async iterable.
+The function has a safety check, to simply return the input, if it is already an iterable.
 
 [pipe]:https://vitaly-t.github.io/iter-ops/index.html#pipe
 [toIterable]:https://vitaly-t.github.io/iter-ops/index.html#toIterable
