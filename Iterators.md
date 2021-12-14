@@ -1,4 +1,4 @@
-Pipeline architecture in this library is built on strict type inference. We get this automatically from iterables, but with iterators, we cannot get type information even at run-time, unless we initiate iteration. This is why [pipe] does not accept iterators as the source.
+Pipeline architecture in this library is built on strict type inference. We get this automatically from iterables, but with iterators, we cannot get type information, unless we initiate iteration. This is why [pipe] does not accept iterators as the source.
 
 Helper function [toIterable] can convert any sync/async iterator (or a simple value) into an iterable object:
 
