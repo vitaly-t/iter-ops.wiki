@@ -1,6 +1,6 @@
 Pipeline architecture in this library is built on strict type inference. We get this automatically from iterables, but with iterators, we cannot get type information, unless we initiate iteration. This is why [pipe] does not accept iterators as the source.
 
-Helper function [toIterable] can convert any sync/async iterator (or a simple value) into an iterable object:
+However, helper function [toIterable] can convert any sync/async iterator (or a simple value) into an iterable object:
 
 ```ts
 import {toIterable} from 'iter-ops';
@@ -30,6 +30,8 @@ toIterable(it1); // inferred type: Iterable<number>
 
 toIterable(it2); // inferred type: AsyncIterable<number>
 ```
+
+Note that function [toIterable] triggers iteration, to get the first value - the only way to tell the type of iterator.
 
 [pipe]:https://vitaly-t.github.io/iter-ops/index.html#pipe
 [toIterable]:https://vitaly-t.github.io/iter-ops/index.html#toIterable
