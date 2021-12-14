@@ -10,19 +10,19 @@ let index = 0;
 
 const it1 = {
     next() {
-        if (index >= data.length) {
-            return {value: undefined, done: true};
+        if (index < data.length) {
+            return {value: data[index++], done: false};            
         }
-        return {value: data[index++], done: false};
+        return {value: undefined, done: true};
     }
 };
 
 const it2 = {
     async next() {
-        if (index >= data.length) {
-            return {value: undefined, done: true};
+        if (index < data.length) {
+            return {value: data[index++], done: false};            
         }
-        return {value: data[index++], done: false};
+        return {value: undefined, done: true};
     }
 };
 
