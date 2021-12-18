@@ -17,7 +17,7 @@
 
 Equivalent to `find(condition)` can have several forms...
 
-* `pipe(iterable, first(condition))`
+* `pipe(iterable, first(condition))` - the simplest, and best-performing
 * `pipe(iterable, filter(condition), first())`
 * `pipe(iterable, filter(condition), take(1))`
 
