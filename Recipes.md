@@ -15,19 +15,11 @@
 
 ### find (first)
 
-Equivalent to `find(condition)` can have two forms...
+Equivalent to `find(condition)` can have several forms...
 
-* when we want just the final value:
-
-```ts
-pipe(iterable, filter(condition)).first //=> first matched item | undefined
-```
-
-* when we want to continue the pipe sequence:
-
-```ts
-pipe(iterable, filter(condition), take(1)) //=> one-value iterable with the matched item
-```
+* `pipe(iterable, first(condition))`
+* `pipe(iterable, filter(condition), first())`
+* `pipe(iterable, filter(condition), take(1))`
 
 ### find (last)
 
