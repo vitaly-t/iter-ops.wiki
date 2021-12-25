@@ -45,13 +45,13 @@ Operator [tap] offers the same logic, to tap into each value, without changing t
 
 ### skipUntil
 
-Skipping until `predicate` returns `true` is the same as to `start` once `predicate` returns `true`:
+Skipping until `predicate` returns `true` is the same as to [start] once `predicate` returns `true`:
 
 `skipUntil(predicate)` => `start(predicate)`, i.e. the `predicate` logic is the same
 
 ### skipWhile
 
-Skipping while `predicate` is returning `true` is the same as to `start` once `predicate` returns `true`:
+Skipping while `predicate` is returning `true` is the same as to [start] once `predicate` returns `true`:
 
 `skipWhile(predicate)` => `start(!predicate)`, i.e. reversed `predicate` logic
 
@@ -82,15 +82,17 @@ pipe(
 
 ### takeUntil
 
-Taking until `predicate` returns `true` is the same as to `stop` once `predicate` returns `true`:
+Taking until `predicate` returns `true` is the same as to [stop] once `predicate` returns `true`:
 
 `takeUntil(predicate)` => `stop(predicate)`, i.e. the `predicate` logic is the same
 
 ### takeWhile
 
-Taking while `predicate` is returning `true` is the same as to `stop` once `predicate` returns `true`:
+Taking while `predicate` is returning `true` is the same as to [stop] once `predicate` returns `true`:
 
 `takeWhile(predicate)` => `stop(!predicate)`, i.e. reversed `predicate` logic
 
 [API]:https://vitaly-t.github.io/iter-ops
 [tap]:https://vitaly-t.github.io/iter-ops/index.html#tap
+[start]:https://vitaly-t.github.io/iter-ops/index.html#start
+[stop]:https://vitaly-t.github.io/iter-ops/index.html#stop
