@@ -11,9 +11,11 @@ This separation also has a profound impact on performance, as explained below.
 
 ### Clear separation of synchronous and asynchronous processing
 
-If you look at the [Benchmarks], synchronous iteration can outperform asynchronous nearly 200x times over. This is a strong indication of just how bad an idea it is to process synchronous and asynchronous sequences as one. And yet, this is the path many frameworks are taking, sacrificing performance to the convenience of processing unification.
+If you look at the [Benchmarks], synchronous iteration outperforms asynchronous many times over. This tells us that mixing synchronous and asynchronous processing into one isn't a good idea. However, this is the path many frameworks are taking, sacrificing performance to the convenience of processing unification.
 
-What makes matter worse, is that in the real world applications, the amount of asynchronous processing is significantly lower than synchronous. Ignoring this means throwing performance and scalability under the bus. To design a good product, you need a clear picture of your data flow, in order to be able to improve on performance and scalability efficiently, and that does require separation of synchronous and asynchronous layers in your data processing.
+What makes matter worse, is that in the real world applications, the amount of asynchronous processing is significantly lower than synchronous.
+
+To design a good product, you need a clear picture of your data flow, in order to be able to improve on performance and scalability efficiently, and that does require separation of synchronous and asynchronous layers in your data processing.
 
 To illustrate this, let's start with a bad code example:
 
@@ -61,7 +63,7 @@ for await(const a of k) {
 }
 ```
 
-By separating synchronous processing pipeline from asynchronous one, in the above scenario of filtering through a lot of initial data, before asynchronous processing, we can achieve performance increase of easily 100x times over.
+Just by separating synchronous processing pipeline from asynchronous one, in the above scenario of filtering through a lot of initial data, before asynchronous processing, we can achieve performance increase of easily 10x times over.
 
 This library keeps things separately, both through explicit type control and run-time, so there is never any confusion of whether you're doing synchronous or asynchronous data processing at any given time.
 
