@@ -99,5 +99,5 @@ A smarter way is to re-throw after detecting a repeated error. This is why we ha
 ```
 
 [catchError]:https://vitaly-t.github.io/iter-ops/functions/catchError
-[IErrorContext]:https://vitaly-t.github.io/iter-ops/interfaces/IErrorContext.html
+[IErrorContext]:https://vitaly-t.github.io/iter-ops/interfaces/IErrorContext
 [repeats]:https://vitaly-t.github.io/iter-ops/interfaces/functions/repeats
