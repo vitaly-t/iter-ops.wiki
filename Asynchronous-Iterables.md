@@ -30,5 +30,5 @@ for await(const a of i) {
 
 Function [toAsync] has a safety check, to simply return the input, if it is already an asynchronous iterable.
 
-[toAsync]:https://vitaly-t.github.io/iter-ops/index.html#toAsync
+[toAsync]:https://vitaly-t.github.io/iter-ops/functions/toAsync
 [Asynchronous Iterables]:https://github.com/vitaly-t/iter-ops/tree/main/src/ops/async
