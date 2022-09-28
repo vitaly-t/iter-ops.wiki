@@ -36,5 +36,5 @@ And if the iterator throws, you'll have an error outside the pipeline.
 
 The function has a safety check, to simply return the input, if it is already an iterable.
 
-[pipe]:https://vitaly-t.github.io/iter-ops/index.html#pipe
-[toIterable]:https://vitaly-t.github.io/iter-ops/index.html#toIterable
+[pipe]:https://vitaly-t.github.io/iter-ops/functions/pipe
+[toIterable]:https://vitaly-t.github.io/iter-ops/functions/toIterable
