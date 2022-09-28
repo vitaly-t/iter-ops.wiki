@@ -102,5 +102,5 @@ console.log(i.first);
 
 In the same manner, you can add any other external aggregate function to the iteration pipeline.
 
-[spread]:https://vitaly-t.github.io/iter-ops/index.html#spread
-[aggregate]:https://vitaly-t.github.io/iter-ops/index.html#aggregate
+[spread]:https://vitaly-t.github.io/iter-ops/functions/spread
+[aggregate]:https://vitaly-t.github.io/iter-ops/functions/aggregate
