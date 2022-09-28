@@ -89,4 +89,4 @@ const i = pipe(
 [Benchmarks]:https://github.com/vitaly-t/iter-ops/tree/main/benchmarks
 [distinct]:https://vitaly-t.github.io/iter-ops/functions/distinct
 [filter]:https://vitaly-t.github.io/iter-ops/functions/filter
-[IterationState]:https://vitaly-t.github.io/iter-ops/functions/IterationState
+[IterationState]:https://vitaly-t.github.io/iter-ops/types/IterationState
