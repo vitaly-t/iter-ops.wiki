@@ -41,6 +41,8 @@ const i = pipe(
 const result = [...i]; //=> [1, 2, 3]
 ```
 
+See also [flat] operator.
+
 ## Concept
 
 There can be any number of aggregate-logic functions, from generic (`sort`, `group`, etc.), to specific ones.
@@ -103,4 +105,5 @@ console.log(i.first);
 In the same manner, you can add any other external aggregate function to the iteration pipeline.
 
 [spread]:https://vitaly-t.github.io/iter-ops/functions/spread
+[flat]:https://vitaly-t.github.io/iter-ops/functions/flat
 [aggregate]:https://vitaly-t.github.io/iter-ops/functions/aggregate
