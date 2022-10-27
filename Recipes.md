@@ -12,7 +12,7 @@
 * [slice](#slice)
 * [takeUntil](#takeuntil)
 * [takeWhile](#takewhile)
-* [Border values](#border-values) - `min` / `max` / `average`
+* [Border Values](#border-values) - `min` / `max` / `average`
 
 ### find (first)
 
