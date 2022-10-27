@@ -112,6 +112,23 @@ const i = pipe(input, last((value, idx, state) => {
 console.log(...i); //=> -2
 ```
 
+* To find a `max` inside an iterable of numbers:
+
+```ts
+import {pipe, last} from 'iter-ops';
+
+const input = [3, 0, -2, 5, 9, 4];
+
+const i = pipe(input, last((value, idx, state) => {
+    if (!idx || value > state.max) {
+        state.max = value;
+        return true;
+    }
+}));
+
+console.log(...i); //=> 9
+```
+
 [API]:https://vitaly-t.github.io/iter-ops
 [tap]:https://vitaly-t.github.io/iter-ops/functions/tap
 [start]:https://vitaly-t.github.io/iter-ops/functions/start
