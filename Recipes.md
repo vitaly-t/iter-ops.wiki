@@ -147,7 +147,7 @@ console.log(...i); //=> 3.1666(6)
 Alternatively, the average via `map` + `last` operators:
 
 ```ts
-import {pipe, last, map} from 'iter-ops';
+import {pipe, map, last} from 'iter-ops';
 
 const input = [3, 0, -2, 5, 9, 4];
 
