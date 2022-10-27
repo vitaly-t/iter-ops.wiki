@@ -137,9 +137,9 @@ import {pipe, reduce} from 'iter-ops';
 const input = [3, 0, -2, 5, 9, 4];
 
 const i = pipe(input, reduce((prev, curr, idx, state) => {
-    state.sum = idx > 1 ? state.sum + curr : prev;
+    state.sum = idx > 0 ? state.sum + curr : curr;
     return state.sum / (idx + 1);
-}));
+}, 0));
 
 console.log(...i); //=> 3.1666(6)
 ```
