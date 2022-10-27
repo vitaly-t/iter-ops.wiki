@@ -132,17 +132,14 @@ console.log(...i); //=> 9
 * To produce an average value from an iterable of numbers:
 
 ```ts
-import {pipe, last, map} from 'iter-ops';
+import {pipe, reduce} from 'iter-ops';
 
 const input = [3, 0, -2, 5, 9, 4];
 
-const i = pipe(input, map((value, idx, state) => {
-    if (idx) {
-        state.sum += value;
-        return state.sum / (idx + 1);
-    }
-    return state.sum = value;
-}), last());
+const i = pipe(input, reduce((prev, curr, idx, state) => {
+    state.sum = idx > 1 ? state.sum + curr : prev;
+    return state.sum / (idx + 1);
+}));
 
 console.log(...i); //=> 3.1666(6)
 ```
