@@ -12,6 +12,7 @@
 * [slice](#slice)
 * [takeUntil](#takeuntil)
 * [takeWhile](#takewhile)
+* Border values(#border-values) - `min` / `max` / `average`
 
 ### find (first)
 
@@ -91,6 +92,10 @@ Taking until `predicate` returns `true` is the same as to [stop] once `predicate
 Taking while `predicate` is returning `true` is the same as to [stop] once `predicate` returns `true`:
 
 `takeWhile(predicate)` => `stop(!predicate)`, i.e. reversed `predicate` logic
+
+### Border Values
+
+
 
 [API]:https://vitaly-t.github.io/iter-ops
 [tap]:https://vitaly-t.github.io/iter-ops/functions/tap
