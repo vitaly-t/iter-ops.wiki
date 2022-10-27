@@ -95,7 +95,7 @@ Taking while `predicate` is returning `true` is the same as to [stop] once `pred
 
 ### Border Values
 
-* To find a `min` inside an iterable of numbers:
+* To produce a `min` value from an iterable of numbers:
 
 ```ts
 import {pipe, last} from 'iter-ops';
@@ -112,7 +112,7 @@ const i = pipe(input, last((value, idx, state) => {
 console.log(...i); //=> -2
 ```
 
-* To find a `max` inside an iterable of numbers:
+* To produce a `max` value from an iterable of numbers:
 
 ```ts
 import {pipe, last} from 'iter-ops';
@@ -127,6 +127,24 @@ const i = pipe(input, last((value, idx, state) => {
 }));
 
 console.log(...i); //=> 9
+```
+
+* To produce an average value from an iterable of numbers:
+
+```ts
+import {pipe, last, map} from 'iter-ops';
+
+const input = [3, 0, -2, 5, 9, 4];
+
+const i = pipe(input, map((value, idx, state) => {
+    if (idx) {
+        state.sum += value;
+        return state.sum / (idx + 1);
+    }
+    return state.sum = value;
+}), last());
+
+console.log(...i); //=> 3.1666(6)
 ```
 
 [API]:https://vitaly-t.github.io/iter-ops
