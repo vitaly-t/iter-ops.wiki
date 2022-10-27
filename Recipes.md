@@ -162,6 +162,8 @@ const i = pipe(input, map((value, idx, state) => {
 console.log(...i); //=> 3.1666(6)
 ```
 
+The above alternative may be interesting, as it produces current averages (in case they are needed), which you can see by removing `last()`.
+
 [API]:https://vitaly-t.github.io/iter-ops
 [tap]:https://vitaly-t.github.io/iter-ops/functions/tap
 [start]:https://vitaly-t.github.io/iter-ops/functions/start
