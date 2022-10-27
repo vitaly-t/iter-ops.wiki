@@ -144,6 +144,24 @@ const i = pipe(input, reduce((prev, curr, idx, state) => {
 console.log(...i); //=> 3.1666(6)
 ```
 
+Alternatively, the average via `map` + `last` operators:
+
+```ts
+import {pipe, last, map} from 'iter-ops';
+
+const input = [3, 0, -2, 5, 9, 4];
+
+const i = pipe(input, map((value, idx, state) => {
+    if (idx) {
+        state.sum += value;
+        return state.sum / (idx + 1);
+    }
+    return state.sum = value;
+}), last());
+
+console.log(...i); //=> 3.1666(6)
+```
+
 [API]:https://vitaly-t.github.io/iter-ops
 [tap]:https://vitaly-t.github.io/iter-ops/functions/tap
 [start]:https://vitaly-t.github.io/iter-ops/functions/start
