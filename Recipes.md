@@ -95,7 +95,22 @@ Taking while `predicate` is returning `true` is the same as to [stop] once `pred
 
 ### Border Values
 
+* To find a `min` inside an iterable of numbers:
 
+```ts
+import {pipe, last} from 'iter-ops';
+
+const input = [3, 0, -2, 5, 9, 4];
+
+const i = pipe(input, last((value, idx, state) => {
+    if (!idx || value < state.min) {
+        state.min = value;
+        return true;
+    }
+}));
+
+console.log(...i); //=> -2
+```
 
 [API]:https://vitaly-t.github.io/iter-ops
 [tap]:https://vitaly-t.github.io/iter-ops/functions/tap
