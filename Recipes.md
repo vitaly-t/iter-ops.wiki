@@ -119,6 +119,24 @@ const i = pipe(input, reduce((p, c) => p > c ? p : c));
 console.log(...i); //=> 9
 ```
 
+* To produce `min` + `max` values in a single iteration:
+
+```ts
+import {pipe, reduce} from 'iter-ops';
+
+const input = [3, 0, -2, 5, 9, 4];
+
+const i = pipe(input, reduce((p, c) => {
+    p.min = c < p.min ? c : p.min ?? c;
+    p.max = c > p.max ? c : p.max ?? c;
+    return p;
+}, {min: undefined, max: undefined}));
+
+console.log(...i); //=> { min: -2, max: 9 }
+```
+
+Note that in the above implementation, if your input has no values, you will correctly get `{min: undefined, max: undefined}`.
+
 * To produce an average value from an iterable of numbers:
 
 ```ts
