@@ -130,7 +130,7 @@ const i = pipe(input, reduce((p, c) => {
     p.min = c < p.min ? c : p.min ?? c;
     p.max = c > p.max ? c : p.max ?? c;
     return p;
-}, {min: undefined, max: undefined}));
+}, {min: undefined as number, max: undefined as number}));
 
 console.log(...i); //=> { min: -2, max: 9 }
 ```
