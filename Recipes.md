@@ -102,12 +102,7 @@ import {pipe, last} from 'iter-ops';
 
 const input = [3, 0, -2, 5, 9, 4];
 
-const i = pipe(input, last((value, idx, state) => {
-    if (!idx || value < state.min) {
-        state.min = value;
-        return true;
-    }
-}));
+const i = pipe(input, reduce((r, c) => r < c ? r : c));
 
 console.log(...i); //=> -2
 ```
@@ -119,12 +114,7 @@ import {pipe, last} from 'iter-ops';
 
 const input = [3, 0, -2, 5, 9, 4];
 
-const i = pipe(input, last((value, idx, state) => {
-    if (!idx || value > state.max) {
-        state.max = value;
-        return true;
-    }
-}));
+const i = pipe(input, reduce((r, c) => r > c ? r : c));
 
 console.log(...i); //=> 9
 ```
