@@ -131,6 +131,7 @@ const i = pipe(input, reduce((p, c) => {
     p.max = c > p.max ? c : p.max ?? c;
     return p;
 }, {min: undefined as number, max: undefined as number}));
+//=> Iterable<{min: number, max: number}>
 
 console.log(...i); //=> { min: -2, max: 9 }
 ```
