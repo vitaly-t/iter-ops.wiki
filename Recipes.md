@@ -102,7 +102,7 @@ import {pipe, last} from 'iter-ops';
 
 const input = [3, 0, -2, 5, 9, 4];
 
-const i = pipe(input, reduce((r, c) => r < c ? r : c));
+const i = pipe(input, reduce((p, c) => p < c ? p : c));
 
 console.log(...i); //=> -2
 ```
@@ -114,7 +114,7 @@ import {pipe, last} from 'iter-ops';
 
 const input = [3, 0, -2, 5, 9, 4];
 
-const i = pipe(input, reduce((r, c) => r > c ? r : c));
+const i = pipe(input, reduce((p, c) => p > c ? p : c));
 
 console.log(...i); //=> 9
 ```
@@ -126,8 +126,8 @@ import {pipe, reduce} from 'iter-ops';
 
 const input = [3, 0, -2, 5, 9, 4];
 
-const i = pipe(input, reduce((prev, curr, idx, state) => {
-    state.sum = idx > 0 ? state.sum + curr : curr;
+const i = pipe(input, reduce((p, c, idx, state) => {
+    state.sum = idx > 0 ? state.sum + c : c;
     return state.sum / (idx + 1);
 }, 0));
 
