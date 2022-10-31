@@ -53,7 +53,7 @@ Skipping until `predicate` returns `true` is the same as to [start] once `predic
 ### skipWhile
 
 Skipping while `predicate` is returning `true` is the same as to [start] once `predicate` returns `true`,
-but with reversed predicate logic: `skipWhile(predicate)` => `start(!predicate)`
+with reversed predicate logic: `skipWhile(predicate)` => `start(!predicate)`
 
 ### slice
 
@@ -89,7 +89,7 @@ Taking until `predicate` returns `true` is the same as to [stop] once `predicate
 ### takeWhile
 
 Taking while `predicate` is returning `true` is the same as to [stop] once `predicate` returns `true`,
-but with reversed predicate logic: `takeWhile(predicate)` => `stop(!predicate)`
+with reversed predicate logic: `takeWhile(predicate)` => `stop(!predicate)`
 
 ### Border Values
 
