@@ -134,7 +134,7 @@ const i = pipe(input, reduce((p, c) => {
 console.log(...i); //=> { min: -2, max: 9 }
 ```
 
-Note that in the above implementation, if your input has no values, you will get `{min: undefined, max: undefined}`.
+It will produce `{min: undefined, max: undefined}` when the input is empty.
 
 * To produce an average value from an iterable of numbers:
 
