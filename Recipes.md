@@ -146,30 +146,12 @@ const input = [3, 0, -2, 5, 9, 4];
 const i = pipe(input, reduce((p, c, idx, state) => {
     state.sum = (state.sum ?? p) + c;
     return p && state.sum / (idx + 1);
-})); // it will produce `undefined` when the input is empty
+}));
 
 console.log(...i); //=> 3.1666(6)
 ```
 
-Alternatively, the average via `map` + `last` operators:
-
-```ts
-import {pipe, map, last} from 'iter-ops';
-
-const input = [3, 0, -2, 5, 9, 4];
-
-const i = pipe(input, map((value, idx, state) => {
-    if (idx) {
-        state.sum += value;
-        return state.sum / (idx + 1);
-    }
-    return state.sum = value;
-}), last());
-
-console.log(...i); //=> 3.1666(6)
-```
-
-The above alternative may be of interest, as it produces current averages (in case they are needed) throughout the iteration, which you can see by removing `last()`.
+It will produce `undefined` when the input is empty.
 
 [API]:https://vitaly-t.github.io/iter-ops
 [tap]:https://vitaly-t.github.io/iter-ops/functions/tap
