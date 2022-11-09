@@ -47,8 +47,7 @@ Operator [tap] offers the same logic, to tap into each value, without changing t
 
 ### join
 
-Strings can be joined like this: `aggregate(a => a.join(separator))`, or you can define your own
-operator for joining strings:
+Strings can be joined like this: `aggregate(a => a.join(separator))`, or you can define your own operator:
 
 ```ts
 function join(separator?: string) {
@@ -56,7 +55,7 @@ function join(separator?: string) {
 }
 ```
 
-We do not have a dedicated `join` operator, because operator [aggregate] makes it more flexible,
+We do not have a dedicated `join` operator, because operator [aggregate] makes it more generic and flexible,
 so you can have your own `join` operator that handles any type, and not just strings.
 
 ### skipUntil
