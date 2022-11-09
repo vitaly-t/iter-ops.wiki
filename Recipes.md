@@ -7,6 +7,7 @@
 * [find (first)](#find-first)
 * [find (last)](#find-last)
 * [forEach](#foreach)
+* [join](#join)
 * [skipUntil](#skipuntil)
 * [skipWhile](#skipwhile)
 * [slice](#slice)
@@ -43,6 +44,19 @@ pipe(iterable, filter(condition), takeLast(N))
 ### forEach
 
 Operator [tap] offers the same logic, to tap into each value, without changing the output.
+
+### join
+
+An operator for joining strings can be defined as follows:
+
+```ts
+function join(separator?: string) {
+    return aggregate(a => a.join(separator));
+}
+```
+
+We do not have a dedicated `join` operator, because operator [aggregate] makes it more flexible,
+so you can have your own `join` operator that handles any type, and not just strings.
 
 ### skipUntil
 
@@ -157,3 +171,4 @@ It will produce `undefined` when the input is empty.
 [tap]:https://vitaly-t.github.io/iter-ops/functions/tap
 [start]:https://vitaly-t.github.io/iter-ops/functions/start
 [stop]:https://vitaly-t.github.io/iter-ops/functions/stop
+[aggregate]:https://vitaly-t.github.io/iter-ops/functions/aggregate
