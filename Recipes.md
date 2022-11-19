@@ -61,7 +61,7 @@ so you can have your own `join` operator that handles any type, and not just str
 
 ### reverse
 
-Reversal is possible only on a complete dataset, which means you have to aggregate all values first:
+Reversal is possible only on a complete dataset, which means you have to [aggregate] all values first:
 
 ```ts
 pipe(iterable,
