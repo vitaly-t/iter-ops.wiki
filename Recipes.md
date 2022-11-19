@@ -8,6 +8,7 @@
 * [find (last)](#find-last)
 * [forEach](#foreach)
 * [join](#join)
+* [reverse](#reverse)
 * [skipUntil](#skipuntil)
 * [skipWhile](#skipwhile)
 * [slice](#slice)
@@ -57,6 +58,17 @@ function join(separator?: string) {
 
 We do not have a dedicated `join` operator, because operator [aggregate] makes it more generic and flexible,
 so you can have your own `join` operator that handles any type, and not just strings.
+
+### reverse
+
+Reversal is possible only on a complete dataset, which means you have to aggregate all values first:
+
+```ts
+pipe(iterable,
+     aggregate(arr => arr.reverse()), // aggregate and reverse the entire array
+     spread() // spread the array
+    );
+```
 
 ### skipUntil
 
