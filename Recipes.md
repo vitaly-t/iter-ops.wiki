@@ -10,10 +10,8 @@
 * [join](#join)
 * [reverse](#reverse)
 * [skipUntil](#skipuntil)
-* [skipWhile](#skipwhile)
 * [slice](#slice)
 * [takeUntil](#takeuntil)
-* [takeWhile](#takewhile)
 * [Border Values](#border-values) - `min` / `max` / `average`
 
 ### find (first)
@@ -76,11 +74,6 @@ Skipping until `predicate` returns `true` is the same as to [start] once `predic
 
 `skipUntil(predicate)` => `start(predicate)`, i.e. the `predicate` logic is the same
 
-### skipWhile
-
-Skipping while `predicate` is returning `true` is the same as to [start] once `predicate` returns `true`,
-with reversed predicate logic: `skipWhile(predicate)` => `start(!predicate)`
-
 ### slice
 
 For arrays, [slice(start, end)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice) can take negative indexes, relative to the end of the array.
@@ -111,11 +104,6 @@ pipe(
 Taking until `predicate` returns `true` is the same as to [stop] once `predicate` returns `true`:
 
 `takeUntil(predicate)` => `stop(predicate)`, i.e. the `predicate` logic is the same
-
-### takeWhile
-
-Taking while `predicate` is returning `true` is the same as to [stop] once `predicate` returns `true`,
-with reversed predicate logic: `takeWhile(predicate)` => `stop(!predicate)`
 
 ### Border Values
 
