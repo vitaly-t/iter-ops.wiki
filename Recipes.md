@@ -9,9 +9,7 @@
 * [forEach](#foreach)
 * [join](#join)
 * [reverse](#reverse)
-* [skipUntil](#skipuntil)
 * [slice](#slice)
-* [takeUntil](#takeuntil)
 * [Border Values](#border-values) - `min` / `max` / `average`
 
 ### find (first)
@@ -68,12 +66,6 @@ pipe(iterable,
     );
 ```
 
-### skipUntil
-
-Skipping until `predicate` returns `true` is the same as to [start] once `predicate` returns `true`:
-
-`skipUntil(predicate)` => `start(predicate)`, i.e. the `predicate` logic is the same
-
 ### slice
 
 For arrays, [slice(start, end)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice) can take negative indexes, relative to the end of the array.
@@ -98,12 +90,6 @@ pipe(
     take(e - s)
 );
 ```
-
-### takeUntil
-
-Taking until `predicate` returns `true` is the same as to [stop] once `predicate` returns `true`:
-
-`takeUntil(predicate)` => `stop(predicate)`, i.e. the `predicate` logic is the same
 
 ### Border Values
 
