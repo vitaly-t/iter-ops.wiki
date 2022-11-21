@@ -117,9 +117,9 @@ const i = pipe(input, reduce((p, c) => {
     p.max = c > p.max ? c : p.max ?? c;
     return p;
 }, {min: undefined as number, max: undefined as number}));
-//=> Iterable<{min: number, max: number}>
+//=> IterableExt<{min: number, max: number}>
 
-console.log(...i); //=> { min: -2, max: 9 }
+console.log(i.first); //=> { min: -2, max: 9 }
 ```
 
 It will produce `{min: undefined, max: undefined}` when the input is empty.
@@ -134,9 +134,9 @@ const input = [3, 0, -2, 5, 9, 4];
 const i = pipe(input, reduce((p, c, idx, state) => {
     state.sum = (state.sum ?? p) + c;
     return p && state.sum / (idx + 1);
-}));
+})); // IterableExt<number>
 
-console.log(...i); //=> 3.1666(6)
+console.log(i.first); //=> 3.1666(6)
 ```
 
 It will produce `undefined` when the input is empty.
