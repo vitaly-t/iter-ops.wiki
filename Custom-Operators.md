@@ -7,6 +7,7 @@ When using a single existing operator, you can just return the result:
 ```ts
 import {aggregate} from 'iter-ops';
 
+// joins strings with separator:
 function join(separator?: string) {
     return aggregate(a => a.join(separator));
 }
@@ -17,6 +18,7 @@ When using several operators, you need to provide an iteration callback:
 ```ts
 import {distinct, map, Operation} from 'iter-ops';
 
+// selects unique key-values, then remaps into just values:
 function uniqueValues<T, K>(keySelector?: (value: T, index: number) => K): Operation<T, K> {
     return i => map(keySelector)(distinct(keySelector)(i));
 }
