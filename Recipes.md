@@ -78,14 +78,6 @@ const start = 3, end = 7; // start + end indexes
 
 pipe(
     iterable,
-    skipWhile((_, idx) => idx < start),
-    takeWhile((_, idx) => idx < end - start)
-);
-
-// or a shorter form:
-
-pipe(
-    iterable,
     skip(start),
     take(end - start)
 );
