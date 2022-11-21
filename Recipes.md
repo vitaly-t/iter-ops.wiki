@@ -25,6 +25,8 @@ Equivalent to `find(condition)` can have several forms...
 Equivalent to finding the last matching value:
 
 ```ts
+import {pipe, filter, last} from 'iter-ops';
+
 pipe(iterable, filter(condition), last())
 
 // or even simpler:
@@ -47,6 +49,8 @@ Operator [tap] offers the same logic, to tap into each value, without changing t
 Strings can be joined like this: `aggregate(a => a.join(separator))`, or you can define your own operator:
 
 ```ts
+import {pipe, aggregate} from 'iter-ops';
+
 function join(separator?: string) {
     return aggregate(a => a.join(separator));
 }
@@ -60,6 +64,8 @@ so you can have your own `join` operator that handles any type, and not just str
 If the input is indexed (array-like), then the most efficient way is to use [reverse] helper on the source:
 
 ```ts
+import {pipe, reverse} from 'iter-ops';
+
 pipe(
     reverse(['word']), //=> Iterable<string> => 'd', 'r', 'o', 'w'
     // ...operators
@@ -69,6 +75,8 @@ pipe(
 Otherwise, the reversal is only possible on a complete dataset, so you have to [aggregate] the values first:
 
 ```ts
+import {pipe, aggregate, spread} from 'iter-ops';
+
 pipe(iterable,
      aggregate(arr => arr.reverse()), // aggregate and reverse the entire array
      spread() // spread the array
