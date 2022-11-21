@@ -88,9 +88,9 @@ import {pipe, last} from 'iter-ops';
 
 const input = [3, 0, -2, 5, 9, 4];
 
-const i = pipe(input, reduce((p, c) => p < c ? p : c));
+const i = pipe(input, reduce((p, c) => p < c ? p : c)); // IterableExt<number>
 
-console.log(...i); //=> -2
+console.log(i.first); //=> -2
 ```
 
 * To produce a `max` value from an iterable of numbers:
@@ -100,9 +100,9 @@ import {pipe, last} from 'iter-ops';
 
 const input = [3, 0, -2, 5, 9, 4];
 
-const i = pipe(input, reduce((p, c) => p > c ? p : c));
+const i = pipe(input, reduce((p, c) => p > c ? p : c)); // IterableExt<number>
 
-console.log(...i); //=> 9
+console.log(i.first); //=> 9
 ```
 
 * To produce `min` + `max` values in a single iteration:
