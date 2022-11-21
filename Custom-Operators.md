@@ -26,3 +26,13 @@ function uniqueValues<T, R>(keySelector?: (value: T, index: number) => R): Opera
     }
 }
 ```
+
+Usage example:
+
+```ts
+const input: { value: number }[] = [{value: 1}, {value: 2}, {value: 3}, {value: 2}];
+
+const i = pipe(input, uniqueValues(a => a.value)); //=> pick up unique object-values, and return just values
+
+console.log(...i); //=> 1 2 3
+```
