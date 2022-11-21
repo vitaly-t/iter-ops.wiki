@@ -4,7 +4,7 @@ In some cases, you may want to create your own custom operator, by reusing an ex
 
 When your custom operator needs to use just one existing operator, you can simply call it and return the result.
 
-* Example of a string-join operator:
+#### Example of a string-join operator:
 
 ```ts
 function join(separator?: string) {
