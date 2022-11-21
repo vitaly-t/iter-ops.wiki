@@ -74,20 +74,20 @@ This is not possible with iterators, which can only go from start till end.
 However, for any combination of positive indexes, we can replicate the behavior:
 
 ```ts
-const s = 3, e = 7; // start + end indexes
+const start = 3, end = 7; // start + end indexes
 
 pipe(
     iterable,
-    start((_, index) => index === s),
-    stop((_, index) => index === e - s)
+    skipWhile((_, idx) => idx < start),
+    takeWhile((_, idx) => idx < end - start)
 );
 
-// or in a shorter form:
+// or a shorter form:
 
 pipe(
     iterable,
-    skip(s),
-    take(e - s)
+    skip(start),
+    take(end - start)
 );
 ```
 
