@@ -19,7 +19,7 @@ function join(separator?: string) {
 import {distinct, map, Operation} from 'iter-ops';
 
 // selects unique key-values, then remaps into just values:
-function uniqueValues<T, R>(keySelector?: (value: T, index: number) => R): Operation<T, R> {
+function uniqueValues<T, R>(keySelector: (value: T, index: number) => R): Operation<T, R> {
     return i => {
         const k = distinct(keySelector)(i); // process + attach to the source iterator
         return map(keySelector)(k); // process + attach to the previous iterator
