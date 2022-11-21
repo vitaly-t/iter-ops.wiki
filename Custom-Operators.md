@@ -2,7 +2,7 @@ Internal implementation of all existing operators is mostly quite verbose, which
 
 In some cases, you may want to create your own custom operator, by reusing an existing one, or by combining several operators. And here we show you how to do that.
 
-When using a single existing operator, you can just return the result:
+* When using a single existing operator, you can just return the result:
 
 ```ts
 import {aggregate} from 'iter-ops';
@@ -13,7 +13,7 @@ function join(separator?: string) {
 }
 ```
 
-When using several operators, you need to provide an iteration callback:
+* When using several operators, you need to provide an iteration callback:
 
 ```ts
 import {distinct, map, Operation} from 'iter-ops';
