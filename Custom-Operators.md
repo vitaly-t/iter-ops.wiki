@@ -13,6 +13,14 @@ function join(separator?: string) {
 }
 ```
 
+Usage example:
+
+```ts
+const i = pipe('word', join(','));
+
+console.log(...i); //=> w,o,r,d
+```
+
 * When using several existing operators, you need to provide a callback with chain:
 
 ```ts
