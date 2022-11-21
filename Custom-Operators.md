@@ -13,7 +13,7 @@ function join(separator?: string) {
 }
 ```
 
-* When using several existing operators, you need to provide an iteration callback:
+* When using several existing operators, you need to provide a callback with chain:
 
 ```ts
 import {distinct, map, Operation} from 'iter-ops';
