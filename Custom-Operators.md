@@ -2,12 +2,22 @@ Internal implementation of all existing operators is mostly quite verbose, which
 
 In some cases, you may want to create your own custom operator, by reusing an existing one, or by combining several operators. And here we show you how to do that.
 
-When your custom operator needs to use just one existing operator, you can simply call it and return the result.
-
-#### Example of a string-join operator:
+When using a single existing operator, you can just return the result:
 
 ```ts
+import {aggregate} from 'iter-ops';
+
 function join(separator?: string) {
     return aggregate(a => a.join(separator));
+}
+```
+
+When using several operators, you need to provide an iteration callback:
+
+```ts
+import {distinct, map, Operation} from 'iter-ops';
+
+function uniqueValues<T, K>(keySelector?: (value: T, index: number) => K): Operation<T, K> {
+    return i => map(keySelector)(distinct(keySelector)(i));
 }
 ```
