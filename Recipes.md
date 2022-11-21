@@ -84,7 +84,7 @@ pipe(iterable, skip(start), take(end - start));
 * To produce a `min` value from an iterable of numbers:
 
 ```ts
-import {pipe, last} from 'iter-ops';
+import {pipe, reduce} from 'iter-ops';
 
 const input = [3, 0, -2, 5, 9, 4];
 
@@ -96,7 +96,7 @@ console.log(i.first); //=> -2
 * To produce a `max` value from an iterable of numbers:
 
 ```ts
-import {pipe, last} from 'iter-ops';
+import {pipe, reduce} from 'iter-ops';
 
 const input = [3, 0, -2, 5, 9, 4];
 
