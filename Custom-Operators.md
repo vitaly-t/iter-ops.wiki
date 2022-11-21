@@ -2,7 +2,7 @@ Internal implementation of all existing operators is mostly quite verbose, which
 
 In some cases, you may want to create your own custom operator, by reusing an existing one, or by combining several operators. And here we show you how to do that.
 
-* When using a single existing operator, you can just forward the call:
+* When using a single existing operator, you can just forward into it:
 
 ```ts
 import {aggregate} from 'iter-ops';
