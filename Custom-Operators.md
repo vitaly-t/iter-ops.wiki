@@ -2,7 +2,7 @@ Internal implementation of all existing operators is mostly quite verbose, which
 
 In some cases, you may want to create your own custom operator, by reusing an existing one, or by combining several operators. And here we show you how to do that.
 
-* When using a single existing operator, you can just forward into it:
+#### When using a single existing operator, you can just forward into it:
 
 ```ts
 import {aggregate} from 'iter-ops';
@@ -21,7 +21,7 @@ const i = pipe('word', join(','));
 console.log(...i); //=> w,o,r,d
 ```
 
-* When using several existing operators, you need to provide a callback with chain:
+#### When using several existing operators, you need to provide a callback with chain:
 
 ```ts
 import {distinct, map, Operation} from 'iter-ops';
