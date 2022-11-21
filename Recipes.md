@@ -76,11 +76,7 @@ However, for any combination of positive indexes, we can replicate the behavior:
 ```ts
 const start = 3, end = 7; // start + end indexes
 
-pipe(
-    iterable,
-    skip(start),
-    take(end - start)
-);
+pipe(iterable, skip(start), take(end - start));
 ```
 
 ### Border Values
