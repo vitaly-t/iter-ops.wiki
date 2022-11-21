@@ -57,7 +57,16 @@ so you can have your own `join` operator that handles any type, and not just str
 
 ### reverse
 
-Reversal is possible only on a complete dataset, which means you have to [aggregate] all values first:
+If the input is indexed (array-like), then the most efficient way is to use [reverse] helper on the source:
+
+```ts
+pipe(
+    reverse(['word']), //=> Iterable<string> => 'd', 'r', 'o', 'w'
+    // ...operators
+)
+```
+
+Otherwise, the reversal is only possible on a complete dataset, so you have to [aggregate] the values first:
 
 ```ts
 pipe(iterable,
@@ -146,3 +155,4 @@ It will produce `undefined` when the input is empty.
 [start]:https://vitaly-t.github.io/iter-ops/functions/start
 [stop]:https://vitaly-t.github.io/iter-ops/functions/stop
 [aggregate]:https://vitaly-t.github.io/iter-ops/functions/aggregate
+[reverse]:https://vitaly-t.github.io/iter-ops/functions/reverse.html
