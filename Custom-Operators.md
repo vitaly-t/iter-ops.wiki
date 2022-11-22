@@ -27,7 +27,7 @@ For more examples, see [custom-operator collection].
 
 ## Using several operators
 
-When using several existing operators, you need to provide a callback with chain:
+When using several existing operators, you need to return a callback with chain:
 
 ```ts
 import {distinct, map, Operation} from 'iter-ops';
