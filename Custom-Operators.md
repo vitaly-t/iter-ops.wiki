@@ -51,7 +51,7 @@ console.log(...i);
 
 Output:
 
-```json
+```js
 {
   first: [ { group: 'first', value: 111 }, { group: 'first', value: 333 } ],
   second: [ { group: 'second', value: 222 }, { group: 'second', value: 444 } ]
