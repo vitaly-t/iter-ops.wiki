@@ -9,26 +9,18 @@ Some operators (`concat`, `defaultEmpty`, `aggregate`) make it possible to viola
 
 Note that the opposite isn't true, i.e. when the source iterable is asynchronous, you can inject both synchronous and asynchronous iterables, and all will be processed correctly, because addition of synchronous iterables to an asynchronous pipeline doesn't change anything, they will work fine alongside asynchronous iterables.
 
-To use asynchronous operators inside a synchronous pipeline, use [toAsync] to make the source asynchronous.
-
-**Example**
+To make the pipeline asynchronous, you can either use [toAsync] on the source iterable:
 
 ```ts
-import {pipe, toAsync, delay} from 'iter-ops';
-
-const values = [1, 2, 3, 4, 5];
-
-const i = pipe(
-    toAsync(values), // make the source iterable asynchronous
-    delay(1000) // now we can use asynchronous operators here
-);
-
-for await(const a of i) {
-    console.log(a); // will show numbers with 1s delay between them
-}
+pipe(toAsync(syncIterable))
 ```
 
-Function [toAsync] has a safety check, to simply return the input, if it is already an asynchronous iterable.
+Or use [pipeAsync], to make the pipeline asynchronous explicitly:
 
+```ts
+pipeAsync(anyIterable)
+```
+
+[pipeAsync]:https://vitaly-t.github.io/iter-ops/functions/pipeAsync.html
 [toAsync]:https://vitaly-t.github.io/iter-ops/functions/toAsync
 [Asynchronous Iterables]:https://github.com/vitaly-t/iter-ops/tree/main/src/ops/async
