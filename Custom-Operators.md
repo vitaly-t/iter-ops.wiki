@@ -2,6 +2,8 @@ Internal implementation of all existing operators is mostly quite verbose, which
 
 In some cases, you may want to create your own custom operator, by reusing an existing one, or by combining several operators. And here we show you how to do just that.
 
+See also: [Custom-operator collection](https://gist.github.com/vitaly-t/2e2a658b532c89d7350de109229fed03).
+
 ## Using a single operator
 
 When using a single existing operator, you can just forward into it:
