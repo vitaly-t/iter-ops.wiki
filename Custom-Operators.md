@@ -41,10 +41,7 @@ const input: { group: string, value: number }[] = [
     {group: 'second', value: 444}
 ];
 
-const i = pipe(
-    input,
-    groupBy(a => a.group)
-);
+const i = pipe(input, groupBy(a => a.group));
 
 console.log(...i);
 ```
