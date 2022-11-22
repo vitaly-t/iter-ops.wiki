@@ -7,7 +7,7 @@ In some cases, you may want to create your own custom operator, by reusing an ex
 When using a single existing operator, you can just forward into it:
 
 ```ts
-import {aggregate} from 'iter-ops';
+import {aggregate, reduce} from 'iter-ops';
 
 // joins strings with separator:
 function join(separator?: string) {
