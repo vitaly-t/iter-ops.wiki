@@ -7,12 +7,12 @@
 * [Iteration State] - iteration state feature
 * [Iterators] - considerations about iterators
 * [Asynchronous Iterables] - specific considerations
-* [Custom Iterators] - how to create custom iterators
+* [Custom Operators] - how to create custom operators
 * [Recipes] - extra code examples
 * [Aggregates] - documentation for aggregates
 * [Split]  - details about the `split` operator
 
-[Custom Iterators]:https://github.com/vitaly-t/iter-ops/wiki/Custom-Operators
+[Custom Operators]:https://github.com/vitaly-t/iter-ops/wiki/Custom-Operators
 [API]:https://github.com/vitaly-t/iter-ops#api
 [Architecture]:https://github.com/vitaly-t/iter-ops/wiki/Architecture
 [Recipes]:https://github.com/vitaly-t/iter-ops/wiki/Recipes
