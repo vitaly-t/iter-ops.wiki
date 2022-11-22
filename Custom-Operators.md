@@ -23,7 +23,7 @@ function groupBy<T>(predicate: (v: T) => string) {
 }
 ```
 
-Usage example for `join`:
+Example of using `join`:
 
 ```ts
 const i = pipe('word', join(','));
@@ -31,7 +31,7 @@ const i = pipe('word', join(','));
 console.log(...i); //=> w,o,r,d
 ```
 
-Usage example for `groupBy`:
+Example of using `groupBy`:
 
 ```ts
 const input: { group: string, value: number }[] = [
