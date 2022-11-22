@@ -1,8 +1,7 @@
 **Equivalents for frequent operations and well-known operators.**
 
-**NOTE:** This is only for things not explicitly covered by the [API].
-
-See also: [Custom Operators](https://github.com/vitaly-t/iter-ops/wiki/Custom-Operators).
+This is only for things not explicitly covered by the [API]. You can either use the examples directly,
+or create [Custom Operators] from them.
 
 ---
 
@@ -162,8 +161,9 @@ It will produce `undefined` when the input is empty.
 
 ---
 
-See also: [Custom Operators](https://github.com/vitaly-t/iter-ops/wiki/Custom-Operators).
+See also: [Custom Operators]
 
+[Custom Operators]:https://github.com/vitaly-t/iter-ops/wiki/Custom-Operators
 [API]:https://vitaly-t.github.io/iter-ops
 [tap]:https://vitaly-t.github.io/iter-ops/functions/tap
 [start]:https://vitaly-t.github.io/iter-ops/functions/start
