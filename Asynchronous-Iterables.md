@@ -15,7 +15,7 @@ To make the pipeline asynchronous, you can either use [toAsync] on the source it
 pipe(toAsync(syncIterable))
 ```
 
-Or use [pipeAsync], to make the pipeline asynchronous explicitly:
+Or use [pipeAsync] instead, to make the pipeline asynchronous explicitly:
 
 ```ts
 pipeAsync(anyIterable)
