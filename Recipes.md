@@ -2,6 +2,8 @@
 
 **NOTE:** This is only for things not explicitly covered by the [API].
 
+See also: [Custom Operators](https://github.com/vitaly-t/iter-ops/wiki/Custom-Operators).
+
 ---
 
 * [find (first)](#find-first)
