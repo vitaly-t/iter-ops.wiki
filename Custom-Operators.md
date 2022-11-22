@@ -13,14 +13,49 @@ import {aggregate} from 'iter-ops';
 function join(separator?: string) {
     return aggregate(a => a.join(separator));
 }
+
+// groups objects by property value:
+function groupBy<T>(predicate: (v: T) => string) {
+    return reduce((acc: { [key: string]: T[] }, value: T) => {
+        (acc[predicate(value)] ||= []).push(value);
+        return acc;
+    }, {} as { [key: string]: T[] });
+}
 ```
 
-Usage example:
+Usage example for `join`:
 
 ```ts
 const i = pipe('word', join(','));
 
 console.log(...i); //=> w,o,r,d
+```
+
+Usage example for `groupBy`:
+
+```ts
+const input: { group: string, value: number }[] = [
+    {group: 'first', value: 111},
+    {group: 'second', value: 222},
+    {group: 'first', value: 333},
+    {group: 'second', value: 444}
+];
+
+const i = pipe(
+    input,
+    groupBy(a => a.group)
+);
+
+console.log(...i);
+```
+
+Output:
+
+```json
+{
+  first: [ { group: 'first', value: 111 }, { group: 'first', value: 333 } ],
+  second: [ { group: 'second', value: 222 }, { group: 'second', value: 444 } ]
+}
 ```
 
 ## Using several operators
