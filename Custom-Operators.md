@@ -2,8 +2,6 @@ Internal implementation of all existing operators is mostly quite verbose, which
 
 In some cases, you may want to create your own custom operator, by reusing an existing one, or by combining several operators. And here we show you how to do just that.
 
-See also: [Custom-operator collection](https://gist.github.com/vitaly-t/2e2a658b532c89d7350de109229fed03).
-
 ## Using a single operator
 
 When using a single existing operator, you can just forward into it:
@@ -24,6 +22,8 @@ const i = pipe('word', join(','));
 
 console.log(...i); //=> w,o,r,d
 ```
+
+For more examples, see [custom-operator collection].
 
 ## Using several operators
 
@@ -50,3 +50,7 @@ const i = pipe(input, uniqueValues(a => a.value)); //=> pick up unique object-va
 
 console.log(...i); //=> 1 2 3
 ```
+
+For more examples, see [custom-operator collection].
+
+[custom-operator collection]:https://gist.github.com/vitaly-t/2e2a658b532c89d7350de109229fed03
