@@ -54,6 +54,8 @@ What they all have in common is:
 
 That's why we have [aggregate] operator, so you can add any external aggregate function to the iterable pipeline with ease.
 
+---
+
 See also: [Custom Operators]
 
 [Custom Operators]:https://github.com/vitaly-t/iter-ops/wiki/Custom-Operators
