@@ -15,7 +15,7 @@ function join<T>(separator?: string): Operation<T, string> {
 }
 ```
 
-Example of using `join`:
+Usage example:
 
 ```ts
 const i = pipe('word', join(','));
