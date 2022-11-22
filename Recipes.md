@@ -1,7 +1,8 @@
 **Equivalents for frequent operations and well-known operators.**
 
-This is only for things not explicitly covered by the [API]. You can either use the examples directly,
-or create [Custom Operators] from them.
+This is only for things not explicitly covered by the [API].
+
+You can either use the examples directly, or create [Custom Operators] from them.
 
 ---
 
