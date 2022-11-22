@@ -33,10 +33,10 @@ When using several existing operators, you need to provide a callback with chain
 import {distinct, map, Operation} from 'iter-ops';
 
 // selects unique key-values, then remaps into just values:
-function uniqueValues<T, R>(keySelector: (value: T, index: number) => R): Operation<T, R> {
+export function uniqueValues<T, R>(keySelector: (value: T, index: number) => R): Operation<T, R> {
     return i => {
-        const k = distinct(keySelector)(i); // process + chain to the source iterator
-        return map(keySelector)(k); // process + chain to the previous iterator
+        const k = distinct(keySelector)(i);
+        return map(keySelector)(k);
     }
 }
 ```
