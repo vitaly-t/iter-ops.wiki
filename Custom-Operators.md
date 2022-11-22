@@ -10,7 +10,7 @@ When using a single existing operator, you can just forward into it:
 import {aggregate, Operation} from 'iter-ops';
 
 // joins strings with separator:
-export function join<T>(separator?: string): Operation<T, string> {
+function join<T>(separator?: string): Operation<T, string> {
     return aggregate(a => a.join(separator));
 }
 ```
