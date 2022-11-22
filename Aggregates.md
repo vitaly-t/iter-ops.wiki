@@ -45,7 +45,7 @@ See also [flat] operator.
 
 ## Concept
 
-There can be any number of aggregate-logic functions, from generic (`sort`, `group`, etc.), to specific ones.
+There can be any number of aggregate-logic functions, from generic (`sort`, `reverse`, etc.), to specific ones.
 
 What they all have in common is:
 
@@ -54,56 +54,9 @@ What they all have in common is:
 
 That's why we have [aggregate] operator, so you can add any external aggregate function to the iterable pipeline with ease.
 
-## Example
+See also: [Custom Operators]
 
-For the example below, we have:
-
-* `input` - list of objects to be processed
-* `groupBy` - some external, aggregate-like function
-
-```ts
-const input = [
-    {group: 'first', value: 111},
-    {group: 'second', value: 222},
-    {group: 'second', value: 222},
-    {group: 'first', value: 333},
-    {group: 'first', value: 333},
-    {group: 'second', value: 444}
-];
-
-// groups objects by property value:
-function groupBy<T>(array: T[], predicate: (v: T) => string) {
-    return array.reduce((acc, value) => {
-        (acc[predicate(value)] ||= []).push(value);
-        return acc;
-    }, {} as { [key: string]: T[] });
-}
-```
-Let's select objects with unique `value`, and then group those by `group` value:
-
-```ts
-import {pipe, aggregate, distinct} from 'iter-ops';
-
-const i = pipe(
-    input,
-    distinct(a => a.value), // get objects with unique "value"
-    aggregate(values => groupBy(values, a => a.group)) // grouping by "group" value
-);
-
-console.log(i.first);
-```
-
-**output:**
-
-```ts
-{
-  first: [ { group: 'first', value: 111 }, { group: 'first', value: 333 } ],
-  second: [ { group: 'second', value: 222 }, { group: 'second', value: 444 } ]
-}
-```
-
-In the same manner, you can add any other external aggregate function to the iteration pipeline.
-
+[Custom Operators]:https://github.com/vitaly-t/iter-ops/wiki/Custom-Operators
 [spread]:https://vitaly-t.github.io/iter-ops/functions/spread
 [flat]:https://vitaly-t.github.io/iter-ops/functions/flat
 [aggregate]:https://vitaly-t.github.io/iter-ops/functions/aggregate
