@@ -160,6 +160,10 @@ console.log(i.first); //=> 3.1666(6)
 
 It will produce `undefined` when the input is empty.
 
+---
+
+See also: [Custom Operators](https://github.com/vitaly-t/iter-ops/wiki/Custom-Operators).
+
 [API]:https://vitaly-t.github.io/iter-ops
 [tap]:https://vitaly-t.github.io/iter-ops/functions/tap
 [start]:https://vitaly-t.github.io/iter-ops/functions/start
