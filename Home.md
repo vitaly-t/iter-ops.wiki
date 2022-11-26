@@ -3,11 +3,11 @@
 * [Rationale] - why use this library
 * [API] - list of all supported operators
 * [Architecture] - some notes on the architecture
+* [Custom Operators] - how to create custom operators
 * [Error Handling] - how to handle errors
 * [Iteration State] - iteration state feature
 * [Iterators] - considerations about iterators
 * [Asynchronous Iterables] - specific considerations
-* [Custom Operators] - how to create custom operators
 * [Recipes] - extra code examples
 * [Aggregates] - documentation for aggregates
 * [Split]  - details about the `split` operator
