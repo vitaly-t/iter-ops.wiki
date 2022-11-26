@@ -53,4 +53,5 @@ console.log(...i); //=> 1 2 3
 
 For more examples, see [custom-operator collection].
 
-[custom-operator collection]:https://gist.github.com/vitaly-t/2e2a658b532c89d7350de109229fed03
+[custom-operator collection]:https://github.com/vitaly-t/iter-ops-custom
+
