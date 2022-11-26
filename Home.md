@@ -3,8 +3,8 @@
 * [Rationale] - why use this library
 * [API] - list of all supported operators
 * [Architecture] - some notes on the architecture
-* [Custom Operators] - how to create custom operators
 * [Error Handling] - how to handle errors
+* [Custom Operators] - how to create custom operators
 * [Iteration State] - iteration state feature
 * [Iterators] - considerations about iterators
 * [Asynchronous Iterables] - specific considerations
