@@ -23,7 +23,7 @@ const i = pipe('word', join(','));
 console.log(...i); //=> w,o,r,d
 ```
 
-For more examples, see [custom-operator collection].
+See also: [collection of complete operators].
 
 ## Using several operators
 
@@ -51,7 +51,7 @@ const i = pipe(input, uniqueValues(a => a.value)); //=> pick up unique object-va
 console.log(...i); //=> 1 2 3
 ```
 
-For more examples, see [custom-operator collection].
+See also: [collection of complete operators].
 
-[custom-operator collection]:https://github.com/vitaly-t/iter-ops-extras
+[collection of complete operators]:https://github.com/vitaly-t/iter-ops-extras
 
