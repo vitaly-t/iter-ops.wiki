@@ -1,6 +1,6 @@
 Internal implementation of all existing operators is mostly quite verbose, which you can see in the [source code](https://github.com/vitaly-t/iter-ops/tree/main/src/ops).
 
-In some cases, you may want to create your own custom operator, by reusing an existing one, or by combining several operators. And here we show you how to do just that.
+In some cases you may want to create your own custom operator, by reusing an existing one, or by combining several existing operators. And here we show you how to do just that.
 
 ## Using a single operator
 
