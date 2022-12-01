@@ -1,5 +1,7 @@
 In some cases you may want to create your own custom operator, by reusing an existing one, or by combining several existing operators. And here we show you how to do just that.
 
+See also: [collection of complete operators]
+
 ## Using a single operator
 
 When using a single existing operator, you can just forward into it:
@@ -20,8 +22,6 @@ const i = pipe('word', join(','));
 
 console.log(...i); //=> w,o,r,d
 ```
-
-See also: [collection of complete operators].
 
 ## Using several operators
 
@@ -48,7 +48,5 @@ const i = pipe(input, uniqueValues(a => a.value)); //=> pick unique object-value
 
 console.log(...i); //=> 1 2 3
 ```
-
-See also: [collection of complete operators].
 
 [collection of complete operators]:https://github.com/vitaly-t/iter-ops-extras
