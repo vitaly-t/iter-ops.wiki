@@ -1,6 +1,6 @@
 In some cases you may want to create your own custom operator, by reusing an existing one, or by combining several existing operators. And here we show you how to do just that.
 
-See also: [iter-ops-extra] - collection of complete operators.
+See also: [iter-ops-extras] - collection of complete operators.
 
 ## Using a single operator
 
@@ -49,4 +49,4 @@ const i = pipe(input, uniqueValues(a => a.value)); //=> pick unique object-value
 console.log(...i); //=> 1 2 3
 ```
 
-[iter-ops-extra]:https://github.com/vitaly-t/iter-ops-extras
+[iter-ops-extras]:https://github.com/vitaly-t/iter-ops-extras
