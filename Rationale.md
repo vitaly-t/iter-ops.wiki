@@ -86,6 +86,8 @@ const i = pipe(
 );
 ```
 
+Here's a more generic [distinctUntilChanged](https://github.com/vitaly-t/iter-ops-extras/blob/main/src/distinct-until-changed.ts) implementation as a custom operator.
+
 [Benchmarks]:https://github.com/vitaly-t/iter-ops/tree/main/benchmarks
 [distinct]:https://vitaly-t.github.io/iter-ops/functions/distinct
 [filter]:https://vitaly-t.github.io/iter-ops/functions/filter
