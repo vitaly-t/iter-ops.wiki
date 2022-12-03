@@ -6,7 +6,6 @@
 * [Error Handling] - how to handle errors
 * [Custom Operators] - how to create custom operators
 * [Iteration State] - iteration state feature
-* [Iterators] - considerations about iterators
 * [Asynchronous Iterables] - specific considerations
 * [Recipes] - extra code examples
 * [Aggregates] - documentation for aggregates
