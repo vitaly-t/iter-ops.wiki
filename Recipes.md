@@ -161,10 +161,6 @@ console.log(i.first); //=> 3.1666(6)
 
 It will produce `undefined` when the input is empty.
 
----
-
-See also: [Custom Operators]
-
 ### Text Lines Processing
 
 The example below reads a text file line-by-line, then pushes it through `iter-ops` pipeline, and outputs the result
@@ -191,6 +187,10 @@ const i = pipe(source, delay(100));
     dest.close();
 })();
 ```
+
+---
+
+See also: [Custom Operators]
 
 [Custom Operators]:https://github.com/vitaly-t/iter-ops/wiki/Custom-Operators
 [API]:https://vitaly-t.github.io/iter-ops
