@@ -13,6 +13,7 @@ You can either use the examples directly, or create [Custom Operators] from them
 * [reverse](#reverse)
 * [slice](#slice)
 * [Border Values](#border-values) - `min` / `max` / `average`
+* [Text lines processing](#text-line-processing)
 
 ### find (first)
 
@@ -163,6 +164,33 @@ It will produce `undefined` when the input is empty.
 ---
 
 See also: [Custom Operators]
+
+### Text Line Processing
+
+The example below reads a text file line-by-line, then pushes it through `iter-ops` pipeline, and outputs the result
+into another text file. The pipeline is set with delay of 100ms, just to show the pipeline working.
+
+This is to show how you can use an `iter-ops` pipeline to process text files of any size, line-by-line.
+
+```ts
+import {createInterface} from 'readline';
+import {createReadStream, createWriteStream} from 'fs';
+import {pipe, delay} from 'iter-ops';
+
+const source = createInterface(createReadStream('./input.txt'));
+const dest = createWriteStream('./output.txt', { encoding: 'utf8' });
+
+const i = pipe(source, delay(100));
+
+(async function () {
+    for await(const line of i) {
+        console.log(line);
+        dest.write(line + '\n');
+    }
+    source.close();
+    dest.close();
+})();
+```
 
 [Custom Operators]:https://github.com/vitaly-t/iter-ops/wiki/Custom-Operators
 [API]:https://vitaly-t.github.io/iter-ops
