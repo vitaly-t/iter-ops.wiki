@@ -13,7 +13,7 @@ You can either use the examples directly, or create [Custom Operators] from them
 * [reverse](#reverse)
 * [slice](#slice)
 * [Border Values](#border-values) - `min` / `max` / `average`
-* [Text lines processing](#text-line-processing)
+* [Text Lines Processing](#text-lines-processing)
 
 ### find (first)
 
@@ -165,7 +165,7 @@ It will produce `undefined` when the input is empty.
 
 See also: [Custom Operators]
 
-### Text Line Processing
+### Text Lines Processing
 
 The example below reads a text file line-by-line, then pushes it through `iter-ops` pipeline, and outputs the result
 into another text file. The pipeline is set with delay of 100ms, just to show the pipeline working.
